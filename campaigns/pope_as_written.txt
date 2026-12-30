@@ -1,0 +1,11 @@
+# POPE on LLaVA-1.5 7B, with the answers as the model writes them (numbers.tex).
+ada-praw-fp16-llava15_7b             --model llava15_7b --fp16 --eval POPE
+ada-praw-kfac-llava15_7b-r0.5        --model llava15_7b --ratio 0.5 --seed 0 --eval POPE --factors kfac --grad-checkpoint
+ada-praw-kfac-llava15_7b-r0.5-s1     --model llava15_7b --ratio 0.5 --seed 1 --eval POPE --factors kfac --grad-checkpoint
+ada-praw-kfac-llava15_7b-r0.5-s2     --model llava15_7b --ratio 0.5 --seed 2 --eval POPE --factors kfac --grad-checkpoint
+ada-praw-lsvd-llava15_7b-r0.5        --model llava15_7b --ratio 0.5 --seed 0 --eval POPE --grad-checkpoint
+ada-praw-lsvd-llava15_7b-r0.5-s1     --model llava15_7b --ratio 0.5 --seed 1 --eval POPE --grad-checkpoint
+ada-praw-lsvd-llava15_7b-r0.5-s2     --model llava15_7b --ratio 0.5 --seed 2 --eval POPE --grad-checkpoint
+ada-praw-skl_both-llava15_7b-r0.5    --model llava15_7b --ratio 0.5 --seed 0 --eval POPE --factors skl --targets both --grad-checkpoint
+ada-praw-skl_both-llava15_7b-r0.5-s1 --model llava15_7b --ratio 0.5 --seed 1 --eval POPE --factors skl --targets both --grad-checkpoint
+ada-praw-skl_both-llava15_7b-r0.5-s2 --model llava15_7b --ratio 0.5 --seed 2 --eval POPE --factors skl --targets both --grad-checkpoint

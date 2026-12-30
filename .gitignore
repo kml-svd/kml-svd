@@ -1,0 +1,13 @@
+# environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# fetched by scripts/get_third_party.sh
+third_party/
+
+# outputs of a rerun (the shipped outputs are in results/)
+out/
+*.pt

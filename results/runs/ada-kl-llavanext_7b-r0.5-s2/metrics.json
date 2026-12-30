@@ -1,0 +1,175 @@
+{
+ "scores": {
+  "ScienceQA_TEST": {
+   "0": {
+    "split": "test",
+    "Overall": 0.698562221120476,
+    "Adaptations": 0.8775510204081632,
+    "Ancient Egypt and Kush": 1.0,
+    "Ancient Mesopotamia": 1.0,
+    "Animals": 1.0,
+    "Astronomy": 0.4444444444444444,
+    "Atoms and molecules": 0.48717948717948717,
+    "Basic economic principles": 0.5492957746478874,
+    "Cells": 1.0,
+    "Chemical reactions": 1.0,
+    "Cities": 0.4166666666666667,
+    "Classification": 0.7974683544303798,
+    "Classification and scientific names": 0.9782608695652174,
+    "Climate change": 1.0,
+    "Colonial America": 0.42105263157894735,
+    "Context clues": 0.4,
+    "Descriptive details": 0.6666666666666666,
+    "Designing experiments": 0.9726027397260274,
+    "Domain-specific vocabulary": 1.0,
+    "Early 19th century American history": 1.0,
+    "Earth events": 1.0,
+    "Ecological interactions": 0.625,
+    "Ecosystems": 0.7945205479452054,
+    "Engineering practices": 0.9818181818181818,
+    "English colonies in North America": 0.41025641025641024,
+    "Force and motion": 0.8333333333333334,
+    "Fossils": 0.6818181818181818,
+    "Genes to traits": 0.18421052631578946,
+    "Geography": 0.8095238095238095,
+    "Government": 1.0,
+    "Greece": 1.0,
+    "Independent reading comprehension": 1.0,
+    "Informational texts: level 1": 1.0,
+    "Kinetic and potential energy": 1.0,
+    "Magnets": 0.4,
+    "Maps": 0.6739130434782609,
+    "Materials": 0.8111888111888111,
+    "Medieval Asia": 0.5,
+    "Oceania: geography": 0.13725490196078433,
+    "Oceans and continents": 0.8421052631578947,
+    "Oceans and continents\t": 1.0,
+    "Particle motion and energy": 0.34146341463414637,
+    "Persuasive strategies": 0.5454545454545454,
+    "Photosynthesis": 1.0,
+    "Physical Geography": 0.6078431372549019,
+    "Plant reproduction": 0.8333333333333334,
+    "Plants": 0.6666666666666666,
+    "Plate tectonics": 1.0,
+    "Read-alone texts": 1.0,
+    "Rocks and minerals": 0.8275862068965517,
+    "Scientific names": 0.9375,
+    "Solutions": 0.35185185185185186,
+    "State capitals": 0.9871794871794872,
+    "States": 0.5555555555555556,
+    "States of matter": 0.8928571428571429,
+    "The American Revolution": 1.0,
+    "The Americas: geography": 0.26666666666666666,
+    "The Antebellum period": 1.0,
+    "The Civil War and Reconstruction": 1.0,
+    "Thermal energy": 0.6363636363636364,
+    "Topographic maps": 1.0,
+    "Velocity, acceleration, and forces": 0.4032258064516129,
+    "Visual elements": 0.8888888888888888,
+    "Water cycle": 1.0,
+    "Weather and climate": 0.5344827586206896,
+    "World religions": 0.0
+   }
+  },
+  "POPE": {
+   "0": {
+    "split": "Overall",
+    "Overall": 87.04103671706264,
+    "acc": 88.0,
+    "precision": 94.60093896713614,
+    "recall": 80.60000000000001
+   },
+   "1": {
+    "split": "adversarial",
+    "Overall": 85.53236646621862,
+    "acc": 86.36666666666667,
+    "precision": 91.10776186887716,
+    "recall": 80.60000000000001
+   },
+   "2": {
+    "split": "random",
+    "Overall": 88.50658857979504,
+    "acc": 89.53333333333333,
+    "precision": 98.13311688311688,
+    "recall": 80.60000000000001
+   },
+   "3": {
+    "split": "popular",
+    "Overall": 87.13513513513514,
+    "acc": 88.1,
+    "precision": 94.82352941176471,
+    "recall": 80.60000000000001
+   }
+  },
+  "SEEDBench_IMG": {
+   "0": {
+    "split": "none",
+    "Overall": 0.6920320404721754,
+    "Instance Attributes": 0.7233813723381373,
+    "Instance Identity": 0.7165483342435828,
+    "Instance Interaction": 0.6597938144329897,
+    "Instance Location": 0.6257668711656442,
+    "Instances Counting": 0.6223947691050266,
+    "Scene Understanding": 0.7495250158328056,
+    "Spatial Relation": 0.4992389649923896,
+    "Text Understanding": 0.3333333333333333,
+    "Visual Reasoning": 0.7613293051359517
+   }
+  }
+ },
+ "eval_seconds": {
+  "ScienceQA_TEST": 1161.540018081665,
+  "POPE": 7577.094240188599,
+  "SEEDBench_IMG": 11326.674654006958
+ },
+ "compress_seconds": 1407.724161863327,
+ "total_seconds": 21486.66581916809,
+ "peak_gpu_memory_gb": 21.075108528137207,
+ "compress_peak_gpu_memory_gb": 21.075108528137207,
+ "details": {
+  "per_question": [
+   "ScienceQA_TEST",
+   "POPE",
+   "SEEDBench_IMG"
+  ],
+  "predictions": [
+   "ScienceQA_TEST",
+   "POPE",
+   "SEEDBench_IMG"
+  ],
+  "ranks": true
+ },
+ "factors": {
+  "history": [
+   {
+    "pass": 0,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 488078,
+    "response_tokens": 44248,
+    "seconds": 241.87176275253296
+   },
+   {
+    "pass": 1,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 488078,
+    "response_tokens": 44248,
+    "seconds": 532.0417304039001
+   },
+   {
+    "pass": 2,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 488078,
+    "response_tokens": 44248,
+    "seconds": 820.6601977348328
+   }
+  ],
+  "seconds": 820.9072136878967,
+  "group_weights": null,
+  "shrinkage": null,
+  "max_diag_shift": 9.999999999999999e-06
+ },
+ "family": "llavanext"
+}

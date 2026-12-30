@@ -1,0 +1,37 @@
+# 32 to 512 calibration problems, held-out texts (supp_sizes.tex).
+ada-fid-kfac_n128-smolvlm-r0.5        --model smolvlm --ratio 0.5 --seed 0 --nsamples 128 --factors kfac --fidelity outputs
+ada-fid-kfac_n128-llava15_7b-r0.5     --model llava15_7b --ratio 0.5 --seed 0 --nsamples 128 --factors kfac --grad-checkpoint --fidelity outputs
+ada-fid-kfac_n128-qwen2vl_7b-r0.5     --model qwen2vl_7b --ratio 0.5 --seed 0 --nsamples 128 --factors kfac --grad-checkpoint --fidelity outputs
+ada-fid-kfac_n32-smolvlm-r0.5         --model smolvlm --ratio 0.5 --seed 0 --nsamples 32 --factors kfac --fidelity outputs
+ada-fid-kfac_n32-llava15_7b-r0.5      --model llava15_7b --ratio 0.5 --seed 0 --nsamples 32 --factors kfac --grad-checkpoint --fidelity outputs
+ada-fid-kfac_n32-qwen2vl_7b-r0.5      --model qwen2vl_7b --ratio 0.5 --seed 0 --nsamples 32 --factors kfac --grad-checkpoint --fidelity outputs
+ada-fid-kfac_n512-smolvlm-r0.5        --model smolvlm --ratio 0.5 --seed 0 --nsamples 512 --factors kfac --fidelity outputs
+ada-fid-kfac_n512-llava15_7b-r0.5     --model llava15_7b --ratio 0.5 --seed 0 --nsamples 512 --factors kfac --grad-checkpoint --fidelity outputs
+ada-fid-kfac_n512-qwen2vl_7b-r0.5     --model qwen2vl_7b --ratio 0.5 --seed 0 --nsamples 512 --factors kfac --grad-checkpoint --fidelity outputs
+ada-fid-kfac_n64-smolvlm-r0.5         --model smolvlm --ratio 0.5 --seed 0 --nsamples 64 --factors kfac --fidelity outputs
+ada-fid-kfac_n64-llava15_7b-r0.5      --model llava15_7b --ratio 0.5 --seed 0 --nsamples 64 --factors kfac --grad-checkpoint --fidelity outputs
+ada-fid-kfac_n64-qwen2vl_7b-r0.5      --model qwen2vl_7b --ratio 0.5 --seed 0 --nsamples 64 --factors kfac --grad-checkpoint --fidelity outputs
+ada-fid-kl_n128-smolvlm-r0.5          --model smolvlm --ratio 0.5 --seed 0 --nsamples 128 --factors kl --fidelity outputs
+ada-fid-kl_n128-llava15_7b-r0.5       --model llava15_7b --ratio 0.5 --seed 0 --nsamples 128 --factors kl --grad-checkpoint --fidelity outputs
+ada-fid-kl_n128-qwen2vl_7b-r0.5       --model qwen2vl_7b --ratio 0.5 --seed 0 --nsamples 128 --factors kl --grad-checkpoint --fidelity outputs
+ada-fid-kl_n32-smolvlm-r0.5           --model smolvlm --ratio 0.5 --seed 0 --nsamples 32 --factors kl --fidelity outputs
+ada-fid-kl_n32-llava15_7b-r0.5        --model llava15_7b --ratio 0.5 --seed 0 --nsamples 32 --factors kl --grad-checkpoint --fidelity outputs
+ada-fid-kl_n32-qwen2vl_7b-r0.5        --model qwen2vl_7b --ratio 0.5 --seed 0 --nsamples 32 --factors kl --grad-checkpoint --fidelity outputs
+ada-fid-kl_n512-smolvlm-r0.5          --model smolvlm --ratio 0.5 --seed 0 --nsamples 512 --factors kl --fidelity outputs
+ada-fid-kl_n512-llava15_7b-r0.5       --model llava15_7b --ratio 0.5 --seed 0 --nsamples 512 --factors kl --grad-checkpoint --fidelity outputs
+ada-fid-kl_n512-qwen2vl_7b-r0.5       --model qwen2vl_7b --ratio 0.5 --seed 0 --nsamples 512 --factors kl --grad-checkpoint --fidelity outputs
+ada-fid-kl_n64-smolvlm-r0.5           --model smolvlm --ratio 0.5 --seed 0 --nsamples 64 --factors kl --fidelity outputs
+ada-fid-kl_n64-llava15_7b-r0.5        --model llava15_7b --ratio 0.5 --seed 0 --nsamples 64 --factors kl --grad-checkpoint --fidelity outputs
+ada-fid-kl_n64-qwen2vl_7b-r0.5        --model qwen2vl_7b --ratio 0.5 --seed 0 --nsamples 64 --factors kl --grad-checkpoint --fidelity outputs
+ada-fid-skl_both_n128-smolvlm-r0.5    --model smolvlm --ratio 0.5 --seed 0 --nsamples 128 --factors skl --targets both --fidelity outputs
+ada-fid-skl_both_n128-llava15_7b-r0.5 --model llava15_7b --ratio 0.5 --seed 0 --nsamples 128 --factors skl --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_both_n128-qwen2vl_7b-r0.5 --model qwen2vl_7b --ratio 0.5 --seed 0 --nsamples 128 --factors skl --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_both_n32-smolvlm-r0.5     --model smolvlm --ratio 0.5 --seed 0 --nsamples 32 --factors skl --targets both --fidelity outputs
+ada-fid-skl_both_n32-llava15_7b-r0.5  --model llava15_7b --ratio 0.5 --seed 0 --nsamples 32 --factors skl --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_both_n32-qwen2vl_7b-r0.5  --model qwen2vl_7b --ratio 0.5 --seed 0 --nsamples 32 --factors skl --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_both_n512-smolvlm-r0.5    --model smolvlm --ratio 0.5 --seed 0 --nsamples 512 --factors skl --targets both --fidelity outputs
+ada-fid-skl_both_n512-llava15_7b-r0.5 --model llava15_7b --ratio 0.5 --seed 0 --nsamples 512 --factors skl --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_both_n512-qwen2vl_7b-r0.5 --model qwen2vl_7b --ratio 0.5 --seed 0 --nsamples 512 --factors skl --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_both_n64-smolvlm-r0.5     --model smolvlm --ratio 0.5 --seed 0 --nsamples 64 --factors skl --targets both --fidelity outputs
+ada-fid-skl_both_n64-llava15_7b-r0.5  --model llava15_7b --ratio 0.5 --seed 0 --nsamples 64 --factors skl --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_both_n64-qwen2vl_7b-r0.5  --model qwen2vl_7b --ratio 0.5 --seed 0 --nsamples 64 --factors skl --targets both --grad-checkpoint --fidelity outputs

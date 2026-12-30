@@ -1,0 +1,63 @@
+# Further factorizations and calibrations at 50%, on the A40 (supp_variants.tex, supp_seed.tex).
+a40-fp16-smolvlm                      --model smolvlm --fp16 --eval ScienceQA_TEST SEEDBench_IMG --experiments-dir out/lsvd-a40
+a40-fp16-llava15_7b                   --model llava15_7b --fp16 --eval ScienceQA_TEST SEEDBench_IMG --experiments-dir out/lsvd-a40
+a40-fp16-llavanext_7b                 --model llavanext_7b --fp16 --eval ScienceQA_TEST SEEDBench_IMG --experiments-dir out/lsvd-a40
+a40-fp16-llavanext_13b                --model llavanext_13b --fp16 --eval ScienceQA_TEST SEEDBench_IMG --experiments-dir out/lsvd-a40
+a40-fp16-qwen2vl_7b                   --model qwen2vl_7b --fp16 --eval ScienceQA_TEST SEEDBench_IMG --experiments-dir out/lsvd-a40
+a40-generic_kfac-llava15_7b-r0.5      --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --targets model --trajectory self --calib-set generic --diagnostics --experiments-dir out/lsvd-a40
+a40-generic_kfac-qwen2vl_7b-r0.5      --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --targets model --trajectory self --calib-set generic --diagnostics --experiments-dir out/lsvd-a40
+a40-generic_kl-llava15_7b-r0.5        --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --targets model --trajectory self --calib-set generic --experiments-dir out/lsvd-a40
+a40-generic_kl-qwen2vl_7b-r0.5        --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --targets model --trajectory self --calib-set generic --experiments-dir out/lsvd-a40
+a40-generic_nkp-llava15_7b-r0.5       --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors nkp --targets model --trajectory self --calib-set generic --diagnostics --experiments-dir out/lsvd-a40
+a40-generic_nkp-qwen2vl_7b-r0.5       --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors nkp --targets model --trajectory self --calib-set generic --diagnostics --experiments-dir out/lsvd-a40
+a40-gnkp-smolvlm-r0.5                 --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors gnkp --diagnostics --experiments-dir out/lsvd-a40
+a40-gnkp-llava15_7b-r0.5              --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors gnkp --diagnostics --experiments-dir out/lsvd-a40
+a40-gnkp-llavanext_7b-r0.5            --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors gnkp --experiments-dir out/lsvd-a40
+a40-gnkp-qwen2vl_7b-r0.5              --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors gnkp --diagnostics --experiments-dir out/lsvd-a40
+a40-kfac-smolvlm-r0.5                 --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --diagnostics --experiments-dir out/lsvd-a40
+a40-kfac-llavanext_7b-r0.5            --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --diagnostics --experiments-dir out/lsvd-a40
+a40-kfac-llavanext_13b-r0.5           --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --grad-checkpoint --experiments-dir out/lsvd-a40
+a40-kfac-qwen2vl_7b-r0.5              --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --experiments-dir out/lsvd-a40
+a40-kfac_n1024-llava15_7b-r0.5        --model llava15_7b --ratio 0.5 --seed 0 --nsamples 1024 --eval ScienceQA_TEST --factors kfac --experiments-dir out/lsvd-a40
+a40-kl-smolvlm-r0.5                   --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --experiments-dir out/lsvd-a40
+a40-kl-llava15_7b-r0.5                --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --diagnostics --experiments-dir out/lsvd-a40
+a40-kl-llavanext_7b-r0.5              --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --experiments-dir out/lsvd-a40
+a40-kl-llavanext_13b-r0.5             --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --grad-checkpoint --experiments-dir out/lsvd-a40
+a40-kl-qwen2vl_7b-r0.5                --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --experiments-dir out/lsvd-a40
+a40-klf0-smolvlm-r0.5                 --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --first-token mean --experiments-dir out/lsvd-a40
+a40-klf0-llava15_7b-r0.5              --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --first-token mean --experiments-dir out/lsvd-a40
+a40-klf0-llavanext_7b-r0.5            --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --first-token mean --experiments-dir out/lsvd-a40
+a40-klf0-llavanext_13b-r0.5           --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --first-token mean --grad-checkpoint --experiments-dir out/lsvd-a40
+a40-klf0-qwen2vl_7b-r0.5              --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --first-token mean --experiments-dir out/lsvd-a40
+a40-lsvd-smolvlm-r0.5                 --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --experiments-dir out/lsvd-a40
+a40-lsvd-llava15_7b-r0.5              --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --experiments-dir out/lsvd-a40
+a40-lsvd-llavanext_7b-r0.5            --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --experiments-dir out/lsvd-a40
+a40-lsvd-llavanext_13b-r0.5           --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --grad-checkpoint --experiments-dir out/lsvd-a40
+a40-lsvd-qwen2vl_7b-r0.5              --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --experiments-dir out/lsvd-a40
+a40-nkp-smolvlm-r0.5                  --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors nkp --diagnostics --experiments-dir out/lsvd-a40
+a40-nkp-llavanext_7b-r0.5             --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors nkp --diagnostics --experiments-dir out/lsvd-a40
+a40-nkp-llavanext_13b-r0.5            --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors nkp --grad-checkpoint --diagnostics --experiments-dir out/lsvd-a40
+a40-nkp-qwen2vl_7b-r0.5               --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors nkp --diagnostics --experiments-dir out/lsvd-a40
+a40-nkp_n1024-llava15_7b-r0.5         --model llava15_7b --ratio 0.5 --seed 0 --nsamples 1024 --eval ScienceQA_TEST --factors nkp --diagnostics --experiments-dir out/lsvd-a40
+a40-seed-generic_kfac-llava15_7b-r0.5 --model llava15_7b --ratio 0.5 --seed 0 --eval SEEDBench_IMG --factors kfac --targets model --trajectory self --calib-set generic --experiments-dir out/lsvd-a40
+a40-seed-generic_kfac-qwen2vl_7b-r0.5 --model qwen2vl_7b --ratio 0.5 --seed 0 --eval SEEDBench_IMG --factors kfac --targets model --trajectory self --calib-set generic --experiments-dir out/lsvd-a40
+a40-seed-generic_kl-llava15_7b-r0.5   --model llava15_7b --ratio 0.5 --seed 0 --eval SEEDBench_IMG --factors kl --targets model --trajectory self --calib-set generic --experiments-dir out/lsvd-a40
+a40-seed-generic_kl-qwen2vl_7b-r0.5   --model qwen2vl_7b --ratio 0.5 --seed 0 --eval SEEDBench_IMG --factors kl --targets model --trajectory self --calib-set generic --experiments-dir out/lsvd-a40
+a40-seed-generic_nkp-llava15_7b-r0.5  --model llava15_7b --ratio 0.5 --seed 0 --eval SEEDBench_IMG --factors nkp --targets model --trajectory self --calib-set generic --experiments-dir out/lsvd-a40
+a40-seed-generic_nkp-qwen2vl_7b-r0.5  --model qwen2vl_7b --ratio 0.5 --seed 0 --eval SEEDBench_IMG --factors nkp --targets model --trajectory self --calib-set generic --experiments-dir out/lsvd-a40
+a40-seed-kfac-llava15_7b-r0.5         --model llava15_7b --ratio 0.5 --seed 0 --eval SEEDBench_IMG --factors kfac --experiments-dir out/lsvd-a40
+a40-seed-kfac-qwen2vl_7b-r0.5         --model qwen2vl_7b --ratio 0.5 --seed 0 --eval SEEDBench_IMG --factors kfac --experiments-dir out/lsvd-a40
+a40-seed-kl-llava15_7b-r0.5           --model llava15_7b --ratio 0.5 --seed 0 --eval SEEDBench_IMG --factors kl --experiments-dir out/lsvd-a40
+a40-seed-kl-qwen2vl_7b-r0.5           --model qwen2vl_7b --ratio 0.5 --seed 0 --eval SEEDBench_IMG --factors kl --experiments-dir out/lsvd-a40
+a40-seed-lsvd-llava15_7b-r0.5         --model llava15_7b --ratio 0.5 --seed 0 --eval SEEDBench_IMG --experiments-dir out/lsvd-a40
+a40-seed-lsvd-qwen2vl_7b-r0.5         --model qwen2vl_7b --ratio 0.5 --seed 0 --eval SEEDBench_IMG --experiments-dir out/lsvd-a40
+a40-seed-nkp-llava15_7b-r0.5          --model llava15_7b --ratio 0.5 --seed 0 --eval SEEDBench_IMG --factors nkp --experiments-dir out/lsvd-a40
+a40-seed-nkp-qwen2vl_7b-r0.5          --model qwen2vl_7b --ratio 0.5 --seed 0 --eval SEEDBench_IMG --factors nkp --experiments-dir out/lsvd-a40
+a40-self_kfac-smolvlm-r0.5            --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --targets model --trajectory self --diagnostics --experiments-dir out/lsvd-a40
+a40-self_nkp-smolvlm-r0.5             --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors nkp --targets model --trajectory self --diagnostics --experiments-dir out/lsvd-a40
+a40-shrink-llava15_7b-r0.5            --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors nkp --shrink lw --experiments-dir out/lsvd-a40
+a40-shrink-llavanext_7b-r0.5          --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors nkp --shrink lw --experiments-dir out/lsvd-a40
+a40-shrink-qwen2vl_7b-r0.5            --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors nkp --shrink lw --experiments-dir out/lsvd-a40
+a40-snkp-llava15_7b-r0.5              --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors snkp --experiments-dir out/lsvd-a40
+a40-snkp-llavanext_7b-r0.5            --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors snkp --experiments-dir out/lsvd-a40
+a40-snkp-qwen2vl_7b-r0.5              --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors snkp --experiments-dir out/lsvd-a40

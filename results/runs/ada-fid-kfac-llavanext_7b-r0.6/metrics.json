@@ -1,0 +1,46 @@
+{
+ "scores": {},
+ "eval_seconds": {},
+ "compress_seconds": 210.52191615104675,
+ "total_seconds": 812.0459790229797,
+ "peak_gpu_memory_gb": 15.43932056427002,
+ "compress_peak_gpu_memory_gb": 13.983087539672852,
+ "fidelity": {
+  "sqa": {
+   "sequences": 256,
+   "response_tokens": 45492,
+   "kl_per_token": 0.05765934859445479,
+   "same_token": 0.9142486591048976,
+   "ce_increase_per_token": 0.033944320452283176
+  },
+  "coco": {
+   "sequences": 128,
+   "response_tokens": 11976,
+   "kl_per_token": 0.07488265673940656,
+   "same_token": 0.8912825651302605,
+   "ce_increase_per_token": 0.1146889536529089
+  }
+ },
+ "details": {
+  "per_question": [],
+  "predictions": [],
+  "ranks": false
+ },
+ "factors": {
+  "history": [
+   {
+    "pass": 0,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 491162,
+    "response_tokens": 42899,
+    "seconds": 249.6193835735321
+   }
+  ],
+  "seconds": 249.6193835735321,
+  "group_weights": null,
+  "shrinkage": null,
+  "max_diag_shift": 9.999999999999999e-06
+ },
+ "family": "llavanext"
+}

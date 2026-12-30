@@ -1,0 +1,46 @@
+{
+ "scores": {},
+ "eval_seconds": {},
+ "compress_seconds": 54.194350481033325,
+ "total_seconds": 906.5215878486633,
+ "peak_gpu_memory_gb": 17.614393711090088,
+ "compress_peak_gpu_memory_gb": 16.084482192993164,
+ "fidelity": {
+  "sqa": {
+   "sequences": 256,
+   "response_tokens": 40694,
+   "kl_per_token": 0.796435068288347,
+   "same_token": 0.7101784046788224,
+   "ce_increase_per_token": 0.7488828768408754
+  },
+  "coco": {
+   "sequences": 128,
+   "response_tokens": 12163,
+   "kl_per_token": 0.7218250145701404,
+   "same_token": 0.6980185809422017,
+   "ce_increase_per_token": 0.8042346189163551
+  }
+ },
+ "details": {
+  "per_question": [],
+  "predictions": [],
+  "ranks": false
+ },
+ "factors": {
+  "history": [
+   {
+    "pass": 0,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 399470,
+    "response_tokens": 39511,
+    "seconds": 267.2677173614502
+   }
+  ],
+  "seconds": 267.2756881713867,
+  "group_weights": null,
+  "shrinkage": null,
+  "max_diag_shift": 9.999999999999999e-06
+ },
+ "family": "qwen2vl"
+}

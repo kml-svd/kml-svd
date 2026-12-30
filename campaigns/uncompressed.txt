@@ -1,0 +1,13 @@
+# The uncompressed models on the four benchmarks.
+ada-fp16-smolvlm            --model smolvlm --fp16 --eval ScienceQA_TEST POPE SEEDBench_IMG
+ada-fp16-llava15_7b         --model llava15_7b --fp16 --eval ScienceQA_TEST POPE SEEDBench_IMG
+ada-fp16-llavanext_7b       --model llavanext_7b --fp16 --eval ScienceQA_TEST POPE SEEDBench_IMG
+ada-fp16-llavanext_13b      --model llavanext_13b --fp16 --eval ScienceQA_TEST POPE SEEDBench_IMG
+ada-fp16-qwen2vl_7b         --model qwen2vl_7b --fp16 --eval ScienceQA_TEST POPE SEEDBench_IMG
+ada-fp16-qwen25vl_7b        --model qwen25vl_7b --fp16 --eval ScienceQA_TEST POPE TextVQA_VAL
+ada-seed-fp16-qwen25vl_7b   --model qwen25vl_7b --fp16 --eval SEEDBench_IMG
+ada-tvqa-fp16-smolvlm       --model smolvlm --fp16 --eval TextVQA_VAL
+ada-tvqa-fp16-llava15_7b    --model llava15_7b --fp16 --eval TextVQA_VAL
+ada-tvqa-fp16-llavanext_7b  --model llavanext_7b --fp16 --eval TextVQA_VAL
+ada-tvqa-fp16-llavanext_13b --model llavanext_13b --fp16 --eval TextVQA_VAL
+ada-tvqa-fp16-qwen2vl_7b    --model qwen2vl_7b --fp16 --eval TextVQA_VAL

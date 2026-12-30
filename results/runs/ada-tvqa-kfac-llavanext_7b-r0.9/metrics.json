@@ -1,0 +1,42 @@
+{
+ "scores": {
+  "TextVQA_VAL": {
+   "Overall": {
+    "0": 63.702000000000005
+   }
+  }
+ },
+ "eval_seconds": {
+  "TextVQA_VAL": 4555.016005516052
+ },
+ "compress_seconds": 153.69142723083496,
+ "total_seconds": 4712.254123687744,
+ "peak_gpu_memory_gb": 14.638672351837158,
+ "compress_peak_gpu_memory_gb": 13.983087539672852,
+ "details": {
+  "per_question": [
+   "TextVQA_VAL"
+  ],
+  "predictions": [
+   "TextVQA_VAL"
+  ],
+  "ranks": true
+ },
+ "factors": {
+  "history": [
+   {
+    "pass": 0,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 491162,
+    "response_tokens": 42899,
+    "seconds": 249.6193835735321
+   }
+  ],
+  "seconds": 249.6193835735321,
+  "group_weights": null,
+  "shrinkage": null,
+  "max_diag_shift": 9.999999999999999e-06
+ },
+ "family": "llavanext"
+}

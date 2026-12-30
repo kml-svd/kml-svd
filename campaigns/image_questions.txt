@@ -1,0 +1,7 @@
+# ScienceQA-IMG with every image replaced by a gray one, uncompressed models (supp_image.tex).
+ada-blind-fp16-smolvlm       --model smolvlm --fp16 --eval ScienceQA_TEST --lmudata ~/data/kml-svd/lmudata_blind --experiments-dir out/fresh/ada-blind-fp16-smolvlm
+ada-blind-fp16-llava15_7b    --model llava15_7b --fp16 --eval ScienceQA_TEST --lmudata ~/data/kml-svd/lmudata_blind --experiments-dir out/fresh/ada-blind-fp16-llava15_7b
+ada-blind-fp16-llavanext_7b  --model llavanext_7b --fp16 --eval ScienceQA_TEST --lmudata ~/data/kml-svd/lmudata_blind --experiments-dir out/fresh/ada-blind-fp16-llavanext_7b
+ada-blind-fp16-llavanext_13b --model llavanext_13b --fp16 --eval ScienceQA_TEST --lmudata ~/data/kml-svd/lmudata_blind --experiments-dir out/fresh/ada-blind-fp16-llavanext_13b
+ada-blind-fp16-qwen2vl_7b    --model qwen2vl_7b --fp16 --eval ScienceQA_TEST --lmudata ~/data/kml-svd/lmudata_blind --experiments-dir out/fresh/ada-blind-fp16-qwen2vl_7b
+ada-blind-fp16-qwen25vl_7b   --model qwen25vl_7b --fp16 --eval ScienceQA_TEST --lmudata ~/data/kml-svd/lmudata_blind --experiments-dir out/fresh/ada-blind-fp16-qwen25vl_7b

@@ -1,0 +1,29 @@
+{
+ "scores": {},
+ "eval_seconds": {},
+ "compress_seconds": 94.58588480949402,
+ "total_seconds": 311.5486195087433,
+ "peak_gpu_memory_gb": 15.38630723953247,
+ "compress_peak_gpu_memory_gb": 1.5775885581970215,
+ "fidelity": {
+  "sqa": {
+   "sequences": 256,
+   "response_tokens": 45236,
+   "kl_per_token": 0.08912322911091991,
+   "same_token": 0.891546555840481,
+   "ce_increase_per_token": 0.04502751934727968
+  },
+  "coco": {
+   "sequences": 128,
+   "response_tokens": 8765,
+   "kl_per_token": 0.05649033963042052,
+   "same_token": 0.8889903023388477,
+   "ce_increase_per_token": 0.08726850621909854
+  }
+ },
+ "details": {
+  "per_question": [],
+  "predictions": [],
+  "ranks": false
+ }
+}

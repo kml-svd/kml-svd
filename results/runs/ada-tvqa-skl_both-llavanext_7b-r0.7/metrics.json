@@ -1,0 +1,63 @@
+{
+ "scores": {
+  "TextVQA_VAL": {
+   "Overall": {
+    "0": 61.756
+   }
+  }
+ },
+ "eval_seconds": {
+  "TextVQA_VAL": 4861.557398557663
+ },
+ "compress_seconds": 150.38794231414795,
+ "total_seconds": 5039.598479747772,
+ "peak_gpu_memory_gb": 14.039175033569336,
+ "compress_peak_gpu_memory_gb": 13.983087539672852,
+ "details": {
+  "per_question": [
+   "TextVQA_VAL"
+  ],
+  "predictions": [
+   "TextVQA_VAL"
+  ],
+  "ranks": true
+ },
+ "factors": {
+  "history": [
+   {
+    "pass": 0,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 491162,
+    "response_tokens": 42899,
+    "seconds": 457.5140299797058
+   },
+   {
+    "pass": 1,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 491162,
+    "response_tokens": 42899,
+    "seconds": 1170.3535254001617
+   },
+   {
+    "pass": 2,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 491162,
+    "response_tokens": 42899,
+    "seconds": 1881.370266675949
+   }
+  ],
+  "seconds": 1881.571694612503,
+  "group_weights": null,
+  "shrinkage": null,
+  "max_diag_shift": 9.999999999999999e-06
+ },
+ "targets": {
+  "positions": 0,
+  "agree_with_label": 0,
+  "calls": 0
+ },
+ "family": "llavanext"
+}

@@ -1,0 +1,272 @@
+# One element of the method changed at a time, at 50%, calibration seed 0: the benchmarks and the held-out texts, ada-fid-*
+# (ablation.tex, supp_ablation.tex, supp_ablation_answers.tex, supp_targets.tex).
+ada-facts-smolvlm-r0.5                      --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors facts
+ada-facts-llava15_7b-r0.5                   --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors facts --grad-checkpoint
+ada-facts-llavanext_7b-r0.5                 --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors facts --grad-checkpoint
+ada-facts-llavanext_13b-r0.5                --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors facts --grad-checkpoint
+ada-facts-qwen2vl_7b-r0.5                   --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors facts --grad-checkpoint
+ada-fid-facts-smolvlm-r0.5                  --model smolvlm --ratio 0.5 --seed 0 --factors facts --fidelity outputs
+ada-fid-facts-llava15_7b-r0.5               --model llava15_7b --ratio 0.5 --seed 0 --factors facts --grad-checkpoint --fidelity outputs
+ada-fid-facts-llavanext_7b-r0.5             --model llavanext_7b --ratio 0.5 --seed 0 --factors facts --grad-checkpoint --fidelity outputs
+ada-fid-facts-llavanext_13b-r0.5            --model llavanext_13b --ratio 0.5 --seed 0 --factors facts --grad-checkpoint --fidelity outputs
+ada-fid-facts-qwen2vl_7b-r0.5               --model qwen2vl_7b --ratio 0.5 --seed 0 --factors facts --grad-checkpoint --fidelity outputs
+ada-fid-gkl-smolvlm-r0.5                    --model smolvlm --ratio 0.5 --seed 0 --factors gkl --fidelity outputs
+ada-fid-gkl-llava15_7b-r0.5                 --model llava15_7b --ratio 0.5 --seed 0 --factors gkl --grad-checkpoint --fidelity outputs
+ada-fid-gkl-llavanext_7b-r0.5               --model llavanext_7b --ratio 0.5 --seed 0 --factors gkl --grad-checkpoint --fidelity outputs
+ada-fid-gkl-llavanext_13b-r0.5              --model llavanext_13b --ratio 0.5 --seed 0 --factors gkl --grad-checkpoint --fidelity outputs
+ada-fid-gkl-qwen2vl_7b-r0.5                 --model qwen2vl_7b --ratio 0.5 --seed 0 --factors gkl --grad-checkpoint --fidelity outputs
+ada-fid-kfac_both-smolvlm-r0.5              --model smolvlm --ratio 0.5 --seed 0 --factors kfac --targets both --fidelity outputs
+ada-fid-kfac_both-llava15_7b-r0.5           --model llava15_7b --ratio 0.5 --seed 0 --factors kfac --targets both --grad-checkpoint --fidelity outputs
+ada-fid-kfac_both-llavanext_7b-r0.5         --model llavanext_7b --ratio 0.5 --seed 0 --factors kfac --targets both --grad-checkpoint --fidelity outputs
+ada-fid-kfac_both-llavanext_13b-r0.5        --model llavanext_13b --ratio 0.5 --seed 0 --factors kfac --targets both --grad-checkpoint --fidelity outputs
+ada-fid-kfac_both-qwen2vl_7b-r0.5           --model qwen2vl_7b --ratio 0.5 --seed 0 --factors kfac --targets both --grad-checkpoint --fidelity outputs
+ada-fid-kfac_sampled-smolvlm-r0.5           --model smolvlm --ratio 0.5 --seed 0 --factors kfac --targets model --fidelity outputs
+ada-fid-kfac_sampled-llava15_7b-r0.5        --model llava15_7b --ratio 0.5 --seed 0 --factors kfac --targets model --grad-checkpoint --fidelity outputs
+ada-fid-kfac_sampled-llavanext_7b-r0.5      --model llavanext_7b --ratio 0.5 --seed 0 --factors kfac --targets model --grad-checkpoint --fidelity outputs
+ada-fid-kfac_sampled-llavanext_13b-r0.5     --model llavanext_13b --ratio 0.5 --seed 0 --factors kfac --targets model --grad-checkpoint --fidelity outputs
+ada-fid-kfac_sampled-qwen2vl_7b-r0.5        --model qwen2vl_7b --ratio 0.5 --seed 0 --factors kfac --targets model --grad-checkpoint --fidelity outputs
+ada-fid-kfac_sv-smolvlm-r0.5                --model smolvlm --ratio 0.5 --seed 0 --factors kfac --alloc sv --fidelity outputs
+ada-fid-kfac_sv-llava15_7b-r0.5             --model llava15_7b --ratio 0.5 --seed 0 --factors kfac --grad-checkpoint --alloc sv --fidelity outputs
+ada-fid-kfac_sv-llavanext_7b-r0.5           --model llavanext_7b --ratio 0.5 --seed 0 --factors kfac --grad-checkpoint --alloc sv --fidelity outputs
+ada-fid-kfac_sv-llavanext_13b-r0.5          --model llavanext_13b --ratio 0.5 --seed 0 --factors kfac --grad-checkpoint --alloc sv --fidelity outputs
+ada-fid-kfac_sv-qwen2vl_7b-r0.5             --model qwen2vl_7b --ratio 0.5 --seed 0 --factors kfac --grad-checkpoint --alloc sv --fidelity outputs
+ada-fid-kfac_uniform-smolvlm-r0.5           --model smolvlm --ratio 0.5 --seed 0 --factors kfac --alloc uniform --fidelity outputs
+ada-fid-kfac_uniform-llava15_7b-r0.5        --model llava15_7b --ratio 0.5 --seed 0 --factors kfac --grad-checkpoint --alloc uniform --fidelity outputs
+ada-fid-kfac_uniform-llavanext_7b-r0.5      --model llavanext_7b --ratio 0.5 --seed 0 --factors kfac --grad-checkpoint --alloc uniform --fidelity outputs
+ada-fid-kfac_uniform-llavanext_13b-r0.5     --model llavanext_13b --ratio 0.5 --seed 0 --factors kfac --grad-checkpoint --alloc uniform --fidelity outputs
+ada-fid-kfac_uniform-qwen2vl_7b-r0.5        --model qwen2vl_7b --ratio 0.5 --seed 0 --factors kfac --grad-checkpoint --alloc uniform --fidelity outputs
+ada-fid-kl1-smolvlm-r0.5                    --model smolvlm --ratio 0.5 --seed 0 --factors kl --nkp-steps 1 --fidelity outputs
+ada-fid-kl1-llava15_7b-r0.5                 --model llava15_7b --ratio 0.5 --seed 0 --factors kl --nkp-steps 1 --grad-checkpoint --fidelity outputs
+ada-fid-kl1-llavanext_7b-r0.5               --model llavanext_7b --ratio 0.5 --seed 0 --factors kl --nkp-steps 1 --grad-checkpoint --fidelity outputs
+ada-fid-kl1-llavanext_13b-r0.5              --model llavanext_13b --ratio 0.5 --seed 0 --factors kl --nkp-steps 1 --grad-checkpoint --fidelity outputs
+ada-fid-kl1-qwen2vl_7b-r0.5                 --model qwen2vl_7b --ratio 0.5 --seed 0 --factors kl --nkp-steps 1 --grad-checkpoint --fidelity outputs
+ada-fid-kl3-smolvlm-r0.5                    --model smolvlm --ratio 0.5 --seed 0 --factors kl --nkp-steps 3 --fidelity outputs
+ada-fid-kl3-llava15_7b-r0.5                 --model llava15_7b --ratio 0.5 --seed 0 --factors kl --nkp-steps 3 --grad-checkpoint --fidelity outputs
+ada-fid-kl3-llavanext_7b-r0.5               --model llavanext_7b --ratio 0.5 --seed 0 --factors kl --nkp-steps 3 --grad-checkpoint --fidelity outputs
+ada-fid-kl3-llavanext_13b-r0.5              --model llavanext_13b --ratio 0.5 --seed 0 --factors kl --nkp-steps 3 --grad-checkpoint --precise --fidelity outputs
+ada-fid-kl3-qwen2vl_7b-r0.5                 --model qwen2vl_7b --ratio 0.5 --seed 0 --factors kl --nkp-steps 3 --grad-checkpoint --fidelity outputs
+ada-fid-kl8-smolvlm-r0.5                    --model smolvlm --ratio 0.5 --seed 0 --factors kl --nkp-steps 8 --fidelity outputs
+ada-fid-kl8-llava15_7b-r0.5                 --model llava15_7b --ratio 0.5 --seed 0 --factors kl --nkp-steps 8 --grad-checkpoint --fidelity outputs
+ada-fid-kl8-llavanext_7b-r0.5               --model llavanext_7b --ratio 0.5 --seed 0 --factors kl --nkp-steps 8 --grad-checkpoint --fidelity outputs
+ada-fid-kl8-llavanext_13b-r0.5              --model llavanext_13b --ratio 0.5 --seed 0 --factors kl --nkp-steps 8 --grad-checkpoint --precise --fidelity outputs
+ada-fid-kl8-qwen2vl_7b-r0.5                 --model qwen2vl_7b --ratio 0.5 --seed 0 --factors kl --nkp-steps 8 --grad-checkpoint --fidelity outputs
+ada-fid-kl_sampled-smolvlm-r0.5             --model smolvlm --ratio 0.5 --seed 0 --factors kl --targets model --fidelity outputs
+ada-fid-kl_sampled-llava15_7b-r0.5          --model llava15_7b --ratio 0.5 --seed 0 --factors kl --targets model --grad-checkpoint --fidelity outputs
+ada-fid-kl_sampled-llavanext_7b-r0.5        --model llavanext_7b --ratio 0.5 --seed 0 --factors kl --targets model --grad-checkpoint --fidelity outputs
+ada-fid-kl_sampled-llavanext_13b-r0.5       --model llavanext_13b --ratio 0.5 --seed 0 --factors kl --targets model --grad-checkpoint --fidelity outputs
+ada-fid-kl_sampled-qwen2vl_7b-r0.5          --model qwen2vl_7b --ratio 0.5 --seed 0 --factors kl --targets model --grad-checkpoint --fidelity outputs
+ada-fid-kl_sv-smolvlm-r0.5                  --model smolvlm --ratio 0.5 --seed 0 --factors kl --alloc sv --fidelity outputs
+ada-fid-kl_sv-llava15_7b-r0.5               --model llava15_7b --ratio 0.5 --seed 0 --factors kl --grad-checkpoint --alloc sv --fidelity outputs
+ada-fid-kl_sv-llavanext_7b-r0.5             --model llavanext_7b --ratio 0.5 --seed 0 --factors kl --grad-checkpoint --alloc sv --fidelity outputs
+ada-fid-kl_sv-llavanext_13b-r0.5            --model llavanext_13b --ratio 0.5 --seed 0 --factors kl --grad-checkpoint --alloc sv --fidelity outputs
+ada-fid-kl_sv-qwen2vl_7b-r0.5               --model qwen2vl_7b --ratio 0.5 --seed 0 --factors kl --grad-checkpoint --alloc sv --fidelity outputs
+ada-fid-kl_uniform-smolvlm-r0.5             --model smolvlm --ratio 0.5 --seed 0 --factors kl --alloc uniform --fidelity outputs
+ada-fid-kl_uniform-llava15_7b-r0.5          --model llava15_7b --ratio 0.5 --seed 0 --factors kl --grad-checkpoint --alloc uniform --fidelity outputs
+ada-fid-kl_uniform-llavanext_7b-r0.5        --model llavanext_7b --ratio 0.5 --seed 0 --factors kl --grad-checkpoint --alloc uniform --fidelity outputs
+ada-fid-kl_uniform-llavanext_13b-r0.5       --model llavanext_13b --ratio 0.5 --seed 0 --factors kl --grad-checkpoint --alloc uniform --fidelity outputs
+ada-fid-kl_uniform-qwen2vl_7b-r0.5          --model qwen2vl_7b --ratio 0.5 --seed 0 --factors kl --grad-checkpoint --alloc uniform --fidelity outputs
+ada-fid-klf0-smolvlm-r0.5                   --model smolvlm --ratio 0.5 --seed 0 --factors kl --first-token mean --fidelity outputs
+ada-fid-klf0-llava15_7b-r0.5                --model llava15_7b --ratio 0.5 --seed 0 --factors kl --first-token mean --grad-checkpoint --fidelity outputs
+ada-fid-klf0-llavanext_7b-r0.5              --model llavanext_7b --ratio 0.5 --seed 0 --factors kl --first-token mean --grad-checkpoint --fidelity outputs
+ada-fid-klf0-llavanext_13b-r0.5             --model llavanext_13b --ratio 0.5 --seed 0 --factors kl --first-token mean --grad-checkpoint --fidelity outputs
+ada-fid-klf0-qwen2vl_7b-r0.5                --model qwen2vl_7b --ratio 0.5 --seed 0 --factors kl --first-token mean --grad-checkpoint --fidelity outputs
+ada-fid-klmixg-smolvlm-r0.5                 --model smolvlm --ratio 0.5 --seed 0 --factors kl --mix g --fidelity outputs
+ada-fid-klmixg-llava15_7b-r0.5              --model llava15_7b --ratio 0.5 --seed 0 --factors kl --mix g --grad-checkpoint --fidelity outputs
+ada-fid-klmixg-llavanext_7b-r0.5            --model llavanext_7b --ratio 0.5 --seed 0 --factors kl --mix g --grad-checkpoint --fidelity outputs
+ada-fid-klmixg-llavanext_13b-r0.5           --model llavanext_13b --ratio 0.5 --seed 0 --factors kl --mix g --grad-checkpoint --fidelity outputs
+ada-fid-klmixg-qwen2vl_7b-r0.5              --model qwen2vl_7b --ratio 0.5 --seed 0 --factors kl --mix g --grad-checkpoint --fidelity outputs
+ada-fid-klmixx-smolvlm-r0.5                 --model smolvlm --ratio 0.5 --seed 0 --factors kl --mix x --fidelity outputs
+ada-fid-klmixx-llava15_7b-r0.5              --model llava15_7b --ratio 0.5 --seed 0 --factors kl --mix x --grad-checkpoint --fidelity outputs
+ada-fid-klmixx-llavanext_7b-r0.5            --model llavanext_7b --ratio 0.5 --seed 0 --factors kl --mix x --grad-checkpoint --fidelity outputs
+ada-fid-klmixx-llavanext_13b-r0.5           --model llavanext_13b --ratio 0.5 --seed 0 --factors kl --mix x --grad-checkpoint --fidelity outputs
+ada-fid-klmixx-qwen2vl_7b-r0.5              --model qwen2vl_7b --ratio 0.5 --seed 0 --factors kl --mix x --grad-checkpoint --fidelity outputs
+ada-fid-nkp-smolvlm-r0.5                    --model smolvlm --ratio 0.5 --seed 0 --factors nkp --fidelity full
+ada-fid-nkp-llava15_7b-r0.5                 --model llava15_7b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --fidelity full
+ada-fid-nkp-llavanext_7b-r0.5               --model llavanext_7b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --fidelity full
+ada-fid-nkp-llavanext_13b-r0.5              --model llavanext_13b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --fidelity outputs
+ada-fid-nkp-qwen2vl_7b-r0.5                 --model qwen2vl_7b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --fidelity full
+ada-fid-nkp_sv-smolvlm-r0.5                 --model smolvlm --ratio 0.5 --seed 0 --factors nkp --alloc sv --fidelity outputs
+ada-fid-nkp_sv-llava15_7b-r0.5              --model llava15_7b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --alloc sv --fidelity outputs
+ada-fid-nkp_sv-llavanext_7b-r0.5            --model llavanext_7b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --alloc sv --fidelity outputs
+ada-fid-nkp_sv-llavanext_13b-r0.5           --model llavanext_13b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --alloc sv --fidelity outputs
+ada-fid-nkp_sv-qwen2vl_7b-r0.5              --model qwen2vl_7b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --alloc sv --fidelity outputs
+ada-fid-skl-smolvlm-r0.5                    --model smolvlm --ratio 0.5 --seed 0 --factors skl --fidelity full
+ada-fid-skl-llava15_7b-r0.5                 --model llava15_7b --ratio 0.5 --seed 0 --factors skl --grad-checkpoint --fidelity outputs
+ada-fid-skl-llavanext_7b-r0.5               --model llavanext_7b --ratio 0.5 --seed 0 --factors skl --grad-checkpoint --fidelity outputs
+ada-fid-skl-llavanext_13b-r0.5              --model llavanext_13b --ratio 0.5 --seed 0 --factors skl --grad-checkpoint --fidelity outputs
+ada-fid-skl-qwen2vl_7b-r0.5                 --model qwen2vl_7b --ratio 0.5 --seed 0 --factors skl --grad-checkpoint --fidelity full
+ada-fid-skl_both1-smolvlm-r0.5              --model smolvlm --ratio 0.5 --seed 0 --factors skl --nkp-steps 1 --targets both --fidelity outputs
+ada-fid-skl_both1-llava15_7b-r0.5           --model llava15_7b --ratio 0.5 --seed 0 --factors skl --nkp-steps 1 --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_both1-llavanext_7b-r0.5         --model llavanext_7b --ratio 0.5 --seed 0 --factors skl --nkp-steps 1 --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_both1-llavanext_13b-r0.5        --model llavanext_13b --ratio 0.5 --seed 0 --factors skl --nkp-steps 1 --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_both1-qwen2vl_7b-r0.5           --model qwen2vl_7b --ratio 0.5 --seed 0 --factors skl --nkp-steps 1 --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_both3-smolvlm-r0.5              --model smolvlm --ratio 0.5 --seed 0 --factors skl --nkp-steps 3 --targets both --fidelity outputs
+ada-fid-skl_both3-llava15_7b-r0.5           --model llava15_7b --ratio 0.5 --seed 0 --factors skl --nkp-steps 3 --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_both3-llavanext_7b-r0.5         --model llavanext_7b --ratio 0.5 --seed 0 --factors skl --nkp-steps 3 --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_both3-llavanext_13b-r0.5        --model llavanext_13b --ratio 0.5 --seed 0 --factors skl --nkp-steps 3 --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_both3-qwen2vl_7b-r0.5           --model qwen2vl_7b --ratio 0.5 --seed 0 --factors skl --nkp-steps 3 --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_both8-smolvlm-r0.5              --model smolvlm --ratio 0.5 --seed 0 --factors skl --nkp-steps 8 --targets both --fidelity outputs
+ada-fid-skl_both8-llava15_7b-r0.5           --model llava15_7b --ratio 0.5 --seed 0 --factors skl --nkp-steps 8 --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_both8-llavanext_7b-r0.5         --model llavanext_7b --ratio 0.5 --seed 0 --factors skl --nkp-steps 8 --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_both8-llavanext_13b-r0.5        --model llavanext_13b --ratio 0.5 --seed 0 --factors skl --nkp-steps 8 --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_both8-qwen2vl_7b-r0.5           --model qwen2vl_7b --ratio 0.5 --seed 0 --factors skl --nkp-steps 8 --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_both_sv-smolvlm-r0.5            --model smolvlm --ratio 0.5 --seed 0 --factors skl --targets both --alloc sv --fidelity outputs
+ada-fid-skl_both_sv-llava15_7b-r0.5         --model llava15_7b --ratio 0.5 --seed 0 --factors skl --targets both --grad-checkpoint --alloc sv --fidelity outputs
+ada-fid-skl_both_sv-llavanext_7b-r0.5       --model llavanext_7b --ratio 0.5 --seed 0 --factors skl --targets both --grad-checkpoint --alloc sv --fidelity outputs
+ada-fid-skl_both_sv-llavanext_13b-r0.5      --model llavanext_13b --ratio 0.5 --seed 0 --factors skl --targets both --grad-checkpoint --alloc sv --fidelity outputs
+ada-fid-skl_both_sv-qwen2vl_7b-r0.5         --model qwen2vl_7b --ratio 0.5 --seed 0 --factors skl --targets both --grad-checkpoint --alloc sv --fidelity outputs
+ada-fid-skl_both_uniform-smolvlm-r0.5       --model smolvlm --ratio 0.5 --seed 0 --factors skl --targets both --alloc uniform --fidelity outputs
+ada-fid-skl_both_uniform-llava15_7b-r0.5    --model llava15_7b --ratio 0.5 --seed 0 --factors skl --targets both --grad-checkpoint --alloc uniform --fidelity outputs
+ada-fid-skl_both_uniform-llavanext_7b-r0.5  --model llavanext_7b --ratio 0.5 --seed 0 --factors skl --targets both --grad-checkpoint --alloc uniform --fidelity outputs
+ada-fid-skl_both_uniform-llavanext_13b-r0.5 --model llavanext_13b --ratio 0.5 --seed 0 --factors skl --targets both --grad-checkpoint --alloc uniform --fidelity outputs
+ada-fid-skl_both_uniform-qwen2vl_7b-r0.5    --model qwen2vl_7b --ratio 0.5 --seed 0 --factors skl --targets both --grad-checkpoint --alloc uniform --fidelity outputs
+ada-fid-skl_bothmixg-smolvlm-r0.5           --model smolvlm --ratio 0.5 --seed 0 --factors skl --mix g --targets both --fidelity outputs
+ada-fid-skl_bothmixg-llava15_7b-r0.5        --model llava15_7b --ratio 0.5 --seed 0 --factors skl --mix g --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_bothmixg-llavanext_7b-r0.5      --model llavanext_7b --ratio 0.5 --seed 0 --factors skl --mix g --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_bothmixg-llavanext_13b-r0.5     --model llavanext_13b --ratio 0.5 --seed 0 --factors skl --mix g --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_bothmixg-qwen2vl_7b-r0.5        --model qwen2vl_7b --ratio 0.5 --seed 0 --factors skl --mix g --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_bothmixx-smolvlm-r0.5           --model smolvlm --ratio 0.5 --seed 0 --factors skl --mix x --targets both --fidelity outputs
+ada-fid-skl_bothmixx-llava15_7b-r0.5        --model llava15_7b --ratio 0.5 --seed 0 --factors skl --mix x --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_bothmixx-llavanext_7b-r0.5      --model llavanext_7b --ratio 0.5 --seed 0 --factors skl --mix x --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_bothmixx-llavanext_13b-r0.5     --model llavanext_13b --ratio 0.5 --seed 0 --factors skl --mix x --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_bothmixx-qwen2vl_7b-r0.5        --model qwen2vl_7b --ratio 0.5 --seed 0 --factors skl --mix x --targets both --grad-checkpoint --fidelity outputs
+ada-fid-skl_sampled-smolvlm-r0.5            --model smolvlm --ratio 0.5 --seed 0 --factors skl --targets model --fidelity outputs
+ada-fid-skl_sampled-llava15_7b-r0.5         --model llava15_7b --ratio 0.5 --seed 0 --factors skl --targets model --grad-checkpoint --fidelity outputs
+ada-fid-skl_sampled-llavanext_7b-r0.5       --model llavanext_7b --ratio 0.5 --seed 0 --factors skl --targets model --grad-checkpoint --fidelity outputs
+ada-fid-skl_sampled-llavanext_13b-r0.5      --model llavanext_13b --ratio 0.5 --seed 0 --factors skl --targets model --grad-checkpoint --fidelity outputs
+ada-fid-skl_sampled-qwen2vl_7b-r0.5         --model qwen2vl_7b --ratio 0.5 --seed 0 --factors skl --targets model --grad-checkpoint --fidelity outputs
+ada-fid-snkp_both-smolvlm-r0.5              --model smolvlm --ratio 0.5 --seed 0 --factors snkp --targets both --fidelity outputs
+ada-fid-snkp_both-llava15_7b-r0.5           --model llava15_7b --ratio 0.5 --seed 0 --factors snkp --targets both --grad-checkpoint --fidelity outputs
+ada-fid-snkp_both-llavanext_7b-r0.5         --model llavanext_7b --ratio 0.5 --seed 0 --factors snkp --targets both --grad-checkpoint --fidelity outputs
+ada-fid-snkp_both-llavanext_13b-r0.5        --model llavanext_13b --ratio 0.5 --seed 0 --factors snkp --targets both --grad-checkpoint --fidelity outputs
+ada-fid-snkp_both-qwen2vl_7b-r0.5           --model qwen2vl_7b --ratio 0.5 --seed 0 --factors snkp --targets both --grad-checkpoint --fidelity outputs
+ada-gkl-smolvlm-r0.5                        --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors gkl
+ada-gkl-llava15_7b-r0.5                     --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors gkl --grad-checkpoint
+ada-gkl-llavanext_7b-r0.5                   --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors gkl --grad-checkpoint
+ada-gkl-llavanext_13b-r0.5                  --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors gkl --grad-checkpoint
+ada-gkl-qwen2vl_7b-r0.5                     --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors gkl --grad-checkpoint
+ada-kfac_both-smolvlm-r0.5                  --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --targets both
+ada-kfac_both-llava15_7b-r0.5               --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --targets both --grad-checkpoint
+ada-kfac_both-llavanext_7b-r0.5             --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --targets both --grad-checkpoint
+ada-kfac_both-llavanext_13b-r0.5            --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --targets both --grad-checkpoint
+ada-kfac_both-qwen2vl_7b-r0.5               --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --targets both --grad-checkpoint
+ada-kfac_sv-smolvlm-r0.5                    --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --alloc sv
+ada-kfac_sv-llava15_7b-r0.5                 --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --grad-checkpoint --alloc sv
+ada-kfac_sv-llavanext_7b-r0.5               --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --grad-checkpoint --alloc sv
+ada-kfac_sv-llavanext_13b-r0.5              --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --grad-checkpoint --alloc sv
+ada-kfac_sv-qwen2vl_7b-r0.5                 --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --grad-checkpoint --alloc sv
+ada-kfac_uniform-smolvlm-r0.5               --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --alloc uniform
+ada-kfac_uniform-llava15_7b-r0.5            --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --grad-checkpoint --alloc uniform
+ada-kfac_uniform-llavanext_7b-r0.5          --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --grad-checkpoint --alloc uniform
+ada-kfac_uniform-llavanext_13b-r0.5         --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --grad-checkpoint --alloc uniform
+ada-kfac_uniform-qwen2vl_7b-r0.5            --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kfac --grad-checkpoint --alloc uniform
+ada-kl1-smolvlm-r0.5                        --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --nkp-steps 1
+ada-kl1-llava15_7b-r0.5                     --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --nkp-steps 1 --grad-checkpoint
+ada-kl1-llavanext_7b-r0.5                   --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --nkp-steps 1 --grad-checkpoint
+ada-kl1-llavanext_13b-r0.5                  --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --nkp-steps 1 --grad-checkpoint
+ada-kl1-qwen2vl_7b-r0.5                     --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --nkp-steps 1 --grad-checkpoint
+ada-kl3-smolvlm-r0.5                        --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --nkp-steps 3
+ada-kl3-llava15_7b-r0.5                     --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --nkp-steps 3 --grad-checkpoint
+ada-kl3-llavanext_7b-r0.5                   --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --nkp-steps 3 --grad-checkpoint
+ada-kl3-llavanext_13b-r0.5                  --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --nkp-steps 3 --grad-checkpoint --precise
+ada-kl3-qwen2vl_7b-r0.5                     --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --nkp-steps 3 --grad-checkpoint
+ada-kl8-smolvlm-r0.5                        --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --nkp-steps 8
+ada-kl8-llava15_7b-r0.5                     --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --nkp-steps 8 --grad-checkpoint
+ada-kl8-llavanext_7b-r0.5                   --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --nkp-steps 8 --grad-checkpoint
+ada-kl8-llavanext_13b-r0.5                  --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --nkp-steps 8 --grad-checkpoint --precise
+ada-kl8-qwen2vl_7b-r0.5                     --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --nkp-steps 8 --grad-checkpoint
+ada-kl_sampled-smolvlm-r0.5                 --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --targets model
+ada-kl_sampled-llava15_7b-r0.5              --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --targets model --grad-checkpoint
+ada-kl_sampled-llavanext_7b-r0.5            --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --targets model --grad-checkpoint
+ada-kl_sampled-llavanext_13b-r0.5           --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --targets model --grad-checkpoint
+ada-kl_sampled-qwen2vl_7b-r0.5              --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --targets model --grad-checkpoint
+ada-kl_sv-smolvlm-r0.5                      --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --alloc sv
+ada-kl_sv-llava15_7b-r0.5                   --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --grad-checkpoint --alloc sv
+ada-kl_sv-llavanext_7b-r0.5                 --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --grad-checkpoint --alloc sv
+ada-kl_sv-llavanext_13b-r0.5                --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --grad-checkpoint --alloc sv
+ada-kl_sv-qwen2vl_7b-r0.5                   --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --grad-checkpoint --alloc sv
+ada-kl_uniform-smolvlm-r0.5                 --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --alloc uniform
+ada-kl_uniform-llava15_7b-r0.5              --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --grad-checkpoint --alloc uniform
+ada-kl_uniform-llavanext_7b-r0.5            --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --grad-checkpoint --alloc uniform
+ada-kl_uniform-llavanext_13b-r0.5           --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --grad-checkpoint --alloc uniform
+ada-kl_uniform-qwen2vl_7b-r0.5              --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --grad-checkpoint --alloc uniform
+ada-klf0-smolvlm-r0.5                       --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --first-token mean
+ada-klf0-llava15_7b-r0.5                    --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --first-token mean --grad-checkpoint
+ada-klf0-llavanext_7b-r0.5                  --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --first-token mean --grad-checkpoint
+ada-klf0-llavanext_13b-r0.5                 --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --first-token mean --grad-checkpoint
+ada-klf0-qwen2vl_7b-r0.5                    --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --first-token mean --grad-checkpoint
+ada-klmixg-smolvlm-r0.5                     --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --mix g
+ada-klmixg-llava15_7b-r0.5                  --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --mix g --grad-checkpoint
+ada-klmixg-llavanext_7b-r0.5                --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --mix g --grad-checkpoint
+ada-klmixg-llavanext_13b-r0.5               --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --mix g --grad-checkpoint
+ada-klmixg-qwen2vl_7b-r0.5                  --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --mix g --grad-checkpoint
+ada-klmixx-smolvlm-r0.5                     --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --mix x
+ada-klmixx-llava15_7b-r0.5                  --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --mix x --grad-checkpoint
+ada-klmixx-llavanext_7b-r0.5                --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --mix x --grad-checkpoint
+ada-klmixx-llavanext_13b-r0.5               --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --mix x --grad-checkpoint
+ada-klmixx-qwen2vl_7b-r0.5                  --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors kl --mix x --grad-checkpoint
+ada-nkp-smolvlm-r0.5                        --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors nkp
+ada-nkp-llava15_7b-r0.5                     --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors nkp --grad-checkpoint
+ada-nkp-llavanext_7b-r0.5                   --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors nkp --grad-checkpoint
+ada-nkp-llavanext_13b-r0.5                  --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors nkp --grad-checkpoint
+ada-nkp-qwen2vl_7b-r0.5                     --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors nkp --grad-checkpoint
+ada-nkp_sv-smolvlm-r0.5                     --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors nkp --alloc sv
+ada-nkp_sv-llava15_7b-r0.5                  --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors nkp --grad-checkpoint --alloc sv
+ada-nkp_sv-llavanext_7b-r0.5                --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors nkp --grad-checkpoint --alloc sv
+ada-nkp_sv-llavanext_13b-r0.5               --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors nkp --grad-checkpoint --alloc sv
+ada-nkp_sv-qwen2vl_7b-r0.5                  --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors nkp --grad-checkpoint --alloc sv
+ada-skl-smolvlm-r0.5                        --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST POPE SEEDBench_IMG --factors skl
+ada-skl-llava15_7b-r0.5                     --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST POPE SEEDBench_IMG --factors skl --grad-checkpoint
+ada-skl-llavanext_7b-r0.5                   --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST POPE SEEDBench_IMG --factors skl --grad-checkpoint
+ada-skl-llavanext_13b-r0.5                  --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST POPE SEEDBench_IMG --factors skl --grad-checkpoint
+ada-skl-qwen2vl_7b-r0.5                     --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST POPE SEEDBench_IMG --factors skl --grad-checkpoint
+ada-skl_both1-smolvlm-r0.5                  --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --nkp-steps 1 --targets both
+ada-skl_both1-llava15_7b-r0.5               --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --nkp-steps 1 --targets both --grad-checkpoint
+ada-skl_both1-llavanext_7b-r0.5             --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --nkp-steps 1 --targets both --grad-checkpoint
+ada-skl_both1-llavanext_13b-r0.5            --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --nkp-steps 1 --targets both --grad-checkpoint
+ada-skl_both1-qwen2vl_7b-r0.5               --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --nkp-steps 1 --targets both --grad-checkpoint
+ada-skl_both3-smolvlm-r0.5                  --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --nkp-steps 3 --targets both
+ada-skl_both3-llava15_7b-r0.5               --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --nkp-steps 3 --targets both --grad-checkpoint
+ada-skl_both3-llavanext_7b-r0.5             --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --nkp-steps 3 --targets both --grad-checkpoint
+ada-skl_both3-llavanext_13b-r0.5            --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --nkp-steps 3 --targets both --grad-checkpoint
+ada-skl_both3-qwen2vl_7b-r0.5               --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --nkp-steps 3 --targets both --grad-checkpoint
+ada-skl_both8-smolvlm-r0.5                  --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --nkp-steps 8 --targets both
+ada-skl_both8-llava15_7b-r0.5               --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --nkp-steps 8 --targets both --grad-checkpoint
+ada-skl_both8-llavanext_7b-r0.5             --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --nkp-steps 8 --targets both --grad-checkpoint
+ada-skl_both8-llavanext_13b-r0.5            --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --nkp-steps 8 --targets both --grad-checkpoint
+ada-skl_both8-qwen2vl_7b-r0.5               --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --nkp-steps 8 --targets both --grad-checkpoint
+ada-skl_both_sv-smolvlm-r0.5                --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --targets both --alloc sv
+ada-skl_both_sv-llava15_7b-r0.5             --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --targets both --grad-checkpoint --alloc sv
+ada-skl_both_sv-llavanext_7b-r0.5           --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --targets both --grad-checkpoint --alloc sv
+ada-skl_both_sv-llavanext_13b-r0.5          --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --targets both --grad-checkpoint --alloc sv
+ada-skl_both_sv-qwen2vl_7b-r0.5             --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --targets both --grad-checkpoint --alloc sv
+ada-skl_both_uniform-smolvlm-r0.5           --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --targets both --alloc uniform
+ada-skl_both_uniform-llava15_7b-r0.5        --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --targets both --grad-checkpoint --alloc uniform
+ada-skl_both_uniform-llavanext_7b-r0.5      --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --targets both --grad-checkpoint --alloc uniform
+ada-skl_both_uniform-llavanext_13b-r0.5     --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --targets both --grad-checkpoint --alloc uniform
+ada-skl_both_uniform-qwen2vl_7b-r0.5        --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --targets both --grad-checkpoint --alloc uniform
+ada-skl_bothmixg-smolvlm-r0.5               --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --mix g --targets both
+ada-skl_bothmixg-llava15_7b-r0.5            --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --mix g --targets both --grad-checkpoint
+ada-skl_bothmixg-llavanext_7b-r0.5          --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --mix g --targets both --grad-checkpoint
+ada-skl_bothmixg-llavanext_13b-r0.5         --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --mix g --targets both --grad-checkpoint
+ada-skl_bothmixg-qwen2vl_7b-r0.5            --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --mix g --targets both --grad-checkpoint
+ada-skl_bothmixx-smolvlm-r0.5               --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --mix x --targets both
+ada-skl_bothmixx-llava15_7b-r0.5            --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --mix x --targets both --grad-checkpoint
+ada-skl_bothmixx-llavanext_7b-r0.5          --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --mix x --targets both --grad-checkpoint
+ada-skl_bothmixx-llavanext_13b-r0.5         --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --mix x --targets both --grad-checkpoint
+ada-skl_bothmixx-qwen2vl_7b-r0.5            --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors skl --mix x --targets both --grad-checkpoint
+ada-skl_sampled-smolvlm-r0.5                --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST POPE TextVQA_VAL SEEDBench_IMG --factors skl --targets model
+ada-skl_sampled-llava15_7b-r0.5             --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST POPE TextVQA_VAL SEEDBench_IMG --factors skl --targets model --grad-checkpoint
+ada-skl_sampled-llavanext_7b-r0.5           --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST POPE TextVQA_VAL SEEDBench_IMG --factors skl --targets model --grad-checkpoint
+ada-skl_sampled-llavanext_13b-r0.5          --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST POPE TextVQA_VAL --factors skl --targets model --grad-checkpoint
+ada-skl_sampled-qwen2vl_7b-r0.5             --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST POPE TextVQA_VAL SEEDBench_IMG --factors skl --targets model --grad-checkpoint
+ada-snkp_both-smolvlm-r0.5                  --model smolvlm --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors snkp --targets both
+ada-snkp_both-llava15_7b-r0.5               --model llava15_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors snkp --targets both --grad-checkpoint
+ada-snkp_both-llavanext_7b-r0.5             --model llavanext_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors snkp --targets both --grad-checkpoint
+ada-snkp_both-llavanext_13b-r0.5            --model llavanext_13b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors snkp --targets both --grad-checkpoint
+ada-snkp_both-qwen2vl_7b-r0.5               --model qwen2vl_7b --ratio 0.5 --seed 0 --eval ScienceQA_TEST --factors snkp --targets both --grad-checkpoint
+ada-tvqa-skl-smolvlm-r0.5                   --model smolvlm --ratio 0.5 --seed 0 --eval TextVQA_VAL --factors skl
+ada-tvqa-skl-llava15_7b-r0.5                --model llava15_7b --ratio 0.5 --seed 0 --eval TextVQA_VAL --factors skl --grad-checkpoint
+ada-tvqa-skl-llavanext_7b-r0.5              --model llavanext_7b --ratio 0.5 --seed 0 --eval TextVQA_VAL --factors skl --grad-checkpoint
+ada-tvqa-skl-llavanext_13b-r0.5             --model llavanext_13b --ratio 0.5 --seed 0 --eval TextVQA_VAL --factors skl --grad-checkpoint
+ada-tvqa-skl-qwen2vl_7b-r0.5                --model qwen2vl_7b --ratio 0.5 --seed 0 --eval TextVQA_VAL --factors skl --grad-checkpoint

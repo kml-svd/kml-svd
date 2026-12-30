@@ -1,0 +1,51 @@
+{
+ "scores": {},
+ "eval_seconds": {},
+ "compress_seconds": 568.283442735672,
+ "total_seconds": 595.2366693019867,
+ "peak_gpu_memory_gb": 19.1634783744812,
+ "compress_peak_gpu_memory_gb": 19.1634783744812,
+ "details": {
+  "per_question": [],
+  "predictions": [],
+  "ranks": false
+ },
+ "factors": {
+  "history": [
+   {
+    "pass": 0,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 221311,
+    "response_tokens": 42643,
+    "seconds": 113.90496587753296
+   },
+   {
+    "pass": 1,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 221311,
+    "response_tokens": 42643,
+    "seconds": 278.99436712265015
+   },
+   {
+    "pass": 2,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 221311,
+    "response_tokens": 42643,
+    "seconds": 445.1368844509125
+   }
+  ],
+  "seconds": 445.35850071907043,
+  "group_weights": null,
+  "shrinkage": null,
+  "max_diag_shift": 1e-06
+ },
+ "targets": {
+  "positions": 127929,
+  "agree_with_label": 74655,
+  "calls": 768
+ },
+ "family": "llava15"
+}

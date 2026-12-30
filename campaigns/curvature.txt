@@ -1,0 +1,34 @@
+# Where the curvature sits, the weight of every token, and the KL objective after every pass (diagnostics.tex, tokens.pdf,
+# supp_curvature.pdf, supp_objective.tex). --save-variants also keeps the factors that ablations.txt evaluates.
+ada-diag-kl-smolvlm           --model smolvlm --ratio 0.5 --seed 0 --factors kl --diagnostics --skip-eval
+ada-diag-kl-llava15_7b        --model llava15_7b --ratio 0.5 --seed 0 --factors kl --grad-checkpoint --diagnostics --skip-eval
+ada-diag-kl-llavanext_7b      --model llavanext_7b --ratio 0.5 --seed 0 --factors kl --grad-checkpoint --diagnostics --skip-eval
+ada-diag-kl-llavanext_13b     --model llavanext_13b --ratio 0.5 --seed 0 --factors kl --grad-checkpoint --diagnostics --skip-eval
+ada-diag-kl-qwen2vl_7b        --model qwen2vl_7b --ratio 0.5 --seed 0 --factors kl --grad-checkpoint --diagnostics --skip-eval
+ada-diag-kl-qwen25vl_7b       --model qwen25vl_7b --ratio 0.5 --seed 0 --factors kl --grad-checkpoint --diagnostics --skip-eval
+ada-diag-nkp-smolvlm          --model smolvlm --ratio 0.5 --seed 0 --factors nkp --diagnostics --skip-eval
+ada-diag-nkp-llava15_7b       --model llava15_7b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --diagnostics --skip-eval
+ada-diag-nkp-llavanext_7b     --model llavanext_7b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --diagnostics --skip-eval
+ada-diag-nkp-llavanext_13b    --model llavanext_13b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --diagnostics --skip-eval
+ada-diag-nkp-qwen2vl_7b       --model qwen2vl_7b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --diagnostics --skip-eval
+ada-diag-nkp-qwen25vl_7b      --model qwen25vl_7b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --diagnostics --skip-eval
+ada-mon-smolvlm               --model smolvlm --ratio 0.5 --seed 0 --factors kl --nkp-steps 8 --monitor --save-variants --skip-eval
+ada-mon-llava15_7b            --model llava15_7b --ratio 0.5 --seed 0 --factors kl --nkp-steps 8 --grad-checkpoint --monitor --save-variants --skip-eval
+ada-mon-llavanext_7b          --model llavanext_7b --ratio 0.5 --seed 0 --factors kl --nkp-steps 8 --grad-checkpoint --monitor --save-variants --skip-eval
+ada-mon-llavanext_13b         --model llavanext_13b --ratio 0.5 --seed 0 --factors kl --nkp-steps 8 --grad-checkpoint --monitor --save-variants --skip-eval
+ada-mon-qwen2vl_7b            --model qwen2vl_7b --ratio 0.5 --seed 0 --factors kl --nkp-steps 8 --grad-checkpoint --monitor --save-variants --skip-eval
+ada-mon-qwen25vl_7b           --model qwen25vl_7b --ratio 0.5 --seed 0 --factors kl --nkp-steps 8 --grad-checkpoint --monitor --save-variants --skip-eval
+ada-monf64-llavanext_13b      --model llavanext_13b --ratio 0.5 --seed 0 --factors kl --nkp-steps 8 --grad-checkpoint --monitor --save-variants --precise --skip-eval
+ada-monnkp-smolvlm            --model smolvlm --ratio 0.5 --seed 0 --factors nkp --monitor --skip-eval
+ada-monnkp-llava15_7b         --model llava15_7b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --monitor --skip-eval
+ada-monnkp-llavanext_7b       --model llavanext_7b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --monitor --skip-eval
+ada-monnkp-llavanext_13b      --model llavanext_13b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --monitor --skip-eval
+ada-monnkp-qwen2vl_7b         --model qwen2vl_7b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --monitor --skip-eval
+ada-monnkp-qwen25vl_7b        --model qwen25vl_7b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --monitor --skip-eval
+ada-monskl_both-smolvlm       --model smolvlm --ratio 0.5 --seed 0 --factors skl --nkp-steps 8 --targets both --monitor --save-variants --skip-eval
+ada-monskl_both-llava15_7b    --model llava15_7b --ratio 0.5 --seed 0 --factors skl --nkp-steps 8 --targets both --grad-checkpoint --monitor --save-variants --skip-eval
+ada-monskl_both-llavanext_7b  --model llavanext_7b --ratio 0.5 --seed 0 --factors skl --nkp-steps 8 --targets both --grad-checkpoint --monitor --save-variants --skip-eval
+ada-monskl_both-llavanext_13b --model llavanext_13b --ratio 0.5 --seed 0 --factors skl --nkp-steps 8 --targets both --grad-checkpoint --monitor --save-variants --skip-eval
+ada-monskl_both-qwen2vl_7b    --model qwen2vl_7b --ratio 0.5 --seed 0 --factors skl --nkp-steps 8 --targets both --grad-checkpoint --monitor --save-variants --skip-eval
+ada-tok-kl-llava15_7b         --model llava15_7b --ratio 0.5 --seed 0 --factors kl --grad-checkpoint --token-weights --skip-eval
+ada-tok-nkp-llava15_7b        --model llava15_7b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --token-weights --skip-eval

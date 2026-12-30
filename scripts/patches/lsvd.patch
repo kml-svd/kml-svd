@@ -1,0 +1,218 @@
+--- /dev/null
++++ b/fake_quant/utils/_fht.py
+@@ -0,0 +1,31 @@
++"""kml-svd: `fast_hadamard_transform` if installed, else the same transform in PyTorch.
++
++The CUDA extension is used by LSVD's rotations (W8A8 runs), which this project does
++not run; the fallback keeps the modules importable and computes the same result
++(Sylvester-ordered Walsh-Hadamard transform along the last dimension, times scale).
++"""
++import torch
++
++try:
++    from fast_hadamard_transform import hadamard_transform as _cuda_hadamard_transform
++except ImportError:  # pragma: no cover - depends on the environment
++    _cuda_hadamard_transform = None
++
++
++def _torch_hadamard_transform(x: torch.Tensor, scale: float = 1.0) -> torch.Tensor:
++    n = x.shape[-1]
++    if n & (n - 1):
++        raise ValueError(f"last dimension must be a power of two, got {n}")
++    y = x.reshape(-1, n)
++    h = 1
++    while h < n:
++        y = y.view(y.shape[0], n // (2 * h), 2, h)
++        y = torch.stack((y[:, :, 0, :] + y[:, :, 1, :], y[:, :, 0, :] - y[:, :, 1, :]), dim=2)
++        h *= 2
++    return (y.reshape(x.shape) * scale).to(x.dtype)
++
++
++def hadamard_transform(x, scale=1.0):
++    if _cuda_hadamard_transform is not None and x.is_cuda:
++        return _cuda_hadamard_transform(x, scale)
++    return _torch_hadamard_transform(x, scale)
+--- a/fake_quant/utils/data_utils.py
++++ b/fake_quant/utils/data_utils.py
+@@ -168,8 +168,8 @@
+             chunks = split_list(lst, n)
+             return chunks[k]
+         try:
+-            question_file = '../data/scienceqa/llava_train_QCM-LEA.json' 
+-            image_base = '../data/scienceqa/images/train/'
++            question_file = os.path.join(os.environ.get('LSVD_DATA_ROOT', '../data'), 'scienceqa/llava_train_QCM-LEA.json')  # kml-svd
++            image_base = os.path.join(os.environ.get('LSVD_DATA_ROOT', '../data'), 'scienceqa/images/train/')  # kml-svd
+             dataset = json.load(open(os.path.expanduser(question_file), "r"))
+         except:
+             raise FileNotFoundError("ScienceQA data file not found. Please paste the path above.")
+--- a/fake_quant/utils/eval_utilsdistllava.py
++++ b/fake_quant/utils/eval_utilsdistllava.py
+@@ -107,7 +107,6 @@
+ 
+ @torch.no_grad()
+ def evaluator(model, testenc, dev, args, tokenizer, image_processor):
+-    from vlmeval.inference import infer_data
+     from vlmeval.smp import dump, get_rank_and_world_size, string, load
+     from vlmeval.dataset import DATASET_TYPE
+     import pandas as pd
+--- a/fake_quant/utils/eval_utilsdistsmovlm.py
++++ b/fake_quant/utils/eval_utilsdistsmovlm.py
+@@ -14,7 +14,6 @@
+ import datetime
+ @torch.no_grad()
+ def evaluator(model, testenc, dev, args, image_processor):
+-    from vlmeval.inference import infer_data
+     from vlmeval.smp import dump, get_rank_and_world_size, string, load
+     from vlmeval.dataset import DATASET_TYPE
+     import pandas as pd
+--- a/fake_quant/utils/hadamard_utils.py
++++ b/fake_quant/utils/hadamard_utils.py
+@@ -1,6 +1,6 @@
+ import torch, math
+ import torch.nn as nn
+-import fast_hadamard_transform
++from . import _fht as fast_hadamard_transform  # kml-svd: CUDA extension optional
+ 
+ # Adapted from https://github.com/Cornell-RelaxML/quip-sharp/blob/main/lib/utils/matmul_had.py
+ 
+--- a/fake_quant/utils/local_ft_grad_utils.py
++++ b/fake_quant/utils/local_ft_grad_utils.py
+@@ -3368,6 +3368,6 @@
+     return Alinear_had
+ 
+ def matmul_had_U_128_cuda(X):
+-    import fast_hadamard_transform
++    from . import _fht as fast_hadamard_transform  # kml-svd: CUDA extension optional
+     n = X.shape[-1]
+     return fast_hadamard_transform.hadamard_transform(X.contiguous(), 1.0/torch.tensor(n).sqrt()) 
+--- a/fake_quant/utils/model_utils.py
++++ b/fake_quant/utils/model_utils.py
+@@ -1404,7 +1404,7 @@
+ 
+ from torch._tensor import Tensor
+ from . import hadamard_utils
+-import fast_hadamard_transform
++from . import _fht as fast_hadamard_transform  # kml-svd: CUDA extension optional
+ import math
+ 
+ class QuantizeLinear(torch.nn.Module):
+--- a/fake_quant/utils/quant_utils.py
++++ b/fake_quant/utils/quant_utils.py
+@@ -3,7 +3,7 @@
+ import torch
+ from . import utils
+ from . import hadamard_utils
+-import fast_hadamard_transform
++from . import _fht as fast_hadamard_transform  # kml-svd: CUDA extension optional
+ 
+ def get_minq_maxq(bits, sym):
+     if sym:
+--- a/fake_quant/utils/rotation_utils.py
++++ b/fake_quant/utils/rotation_utils.py
+@@ -10,7 +10,7 @@
+ from . import hadamard_utils
+ from . import gptq_utils
+ from .hadamard_utils import random_hadamard_matrix, apply_exact_had_to_linear, is_pow2, apply_exact_had_to_linear_nopow2
+-from fast_hadamard_transform import hadamard_transform
++from ._fht import hadamard_transform  # kml-svd
+ from .optimizer_utils import SGDG
+ import logging
+ 
+@@ -1281,7 +1281,7 @@
+     It reshapes X and applies Walsh-Hadamard transform to the last dimension. 
+     Then, it will multiply the retult by another hadamard matrix.
+     '''
+-    from fast_hadamard_transform import hadamard_transform
++    from ._fht import hadamard_transform  # kml-svd
+     from .hadamard_utils import get_had172
+     n = X.shape[-1]
+     K = hadK.shape[-1]
+@@ -1295,7 +1295,7 @@
+         X.shape) 
+ 
+ def rotate_faster_down_proj(layer, model_type, hardK):
+-    from fast_hadamard_transform import hadamard_transform
++    from ._fht import hadamard_transform  # kml-svd
+     if model_type == model_utils.LLAMA_MODEL:
+         W = layer.mlp.down_proj
+     else:
+--- a/fake_quant/utils/svd_utils.py
++++ b/fake_quant/utils/svd_utils.py
+@@ -2859,8 +2859,11 @@
+                         if 'q_proj' in name:
+                             proj_name = 'q_proj'
+                             if hasattr(layer.self_attn.k_proj, 'scaling_diag_matrixS'):
+-                                layer.self_attn.q_proj.scaling_diag_matrixS =  layer.self_attn.k_proj.scaling_diag_matrixS
+-                                layer.self_attn.v_proj.scaling_diag_matrixS =  layer.self_attn.k_proj.scaling_diag_matrixS
++                                # kml-svd: a projection keeps its own input factor when it has one
++                                if getattr(layer.self_attn.q_proj, 'scaling_diag_matrixS', None) is None:
++                                    layer.self_attn.q_proj.scaling_diag_matrixS =  layer.self_attn.k_proj.scaling_diag_matrixS
++                                if getattr(layer.self_attn.v_proj, 'scaling_diag_matrixS', None) is None:
++                                    layer.self_attn.v_proj.scaling_diag_matrixS =  layer.self_attn.k_proj.scaling_diag_matrixS
+                             elif hasattr(layer.self_attn.k_proj, 'scaling_diag_matrix'):
+                                 layer.self_attn.q_proj.scaling_diag_matrix =  layer.self_attn.k_proj.scaling_diag_matrix
+                                 layer.self_attn.v_proj.scaling_diag_matrix =  layer.self_attn.k_proj.scaling_diag_matrix
+@@ -3236,8 +3239,11 @@
+                                 layers[idx].self_attn.q_proj.scaling_diag_matrix =  layers[idx].self_attn.k_proj.scaling_diag_matrix
+                                 layers[idx].self_attn.v_proj.scaling_diag_matrix =  layers[idx].self_attn.k_proj.scaling_diag_matrix
+                             except:
+-                                layers[idx].self_attn.q_proj.scaling_diag_matrixS =  layers[idx].self_attn.k_proj.scaling_diag_matrixS
+-                                layers[idx].self_attn.v_proj.scaling_diag_matrixS =  layers[idx].self_attn.k_proj.scaling_diag_matrixS
++                                # kml-svd: a projection keeps its own input factor when it has one
++                                if getattr(layers[idx].self_attn.q_proj, 'scaling_diag_matrixS', None) is None:
++                                    layers[idx].self_attn.q_proj.scaling_diag_matrixS =  layers[idx].self_attn.k_proj.scaling_diag_matrixS
++                                if getattr(layers[idx].self_attn.v_proj, 'scaling_diag_matrixS', None) is None:
++                                    layers[idx].self_attn.v_proj.scaling_diag_matrixS =  layers[idx].self_attn.k_proj.scaling_diag_matrixS
+                                 logging.info(f"Layer {idx} q_proj and v_proj scaling_diag_matrixS copied")
+                         if 'q_proj' in name:
+                             module_name = 'q_proj'
+--- a/fake_quant/utils/utils.py
++++ b/fake_quant/utils/utils.py
+@@ -52,6 +52,13 @@
+ torch.backends.cuda.matmul.allow_tf32 = False
+ torch.backends.cudnn.allow_tf32 = False
+ import torch.distributed as dist
++
++def _experiments_root():
++    """kml-svd: outputs under $LSVD_EXPERIMENTS_DIR (outside the code tree), else
++    upstream's fake_quant/utils/experiments."""
++    return os.environ.get("LSVD_EXPERIMENTS_DIR") or os.path.join(
++        os.path.dirname(os.path.abspath(__file__)), "experiments")
++
+ def get_dev():
+     if not torch.cuda.is_available():
+         return torch.device('cpu')
+@@ -692,7 +699,7 @@
+         args.save_name = datetime.now().strftime("%Y%m%d_%H%M%S")
+     args.setting = f'W{args.w_bits}A{args.a_bits}K{args.k_bits}V{args.v_bits}'+args.setting
+     setattr(args, 'save_path',
+-            os.path.join(os.path.dirname(os.path.abspath(__file__)), 'experiments', args.model, args.setting))
++            os.path.join(_experiments_root(), args.model, args.setting))
+     os.makedirs(args.save_path, exist_ok=True)
+     cache_namespace = str(args.act_cache_namespace).strip()
+     if (
+@@ -708,12 +715,11 @@
+         )
+     args.act_cache_dir = cache_namespace
+     setattr(args, 'act_cache_dir',
+-            os.path.join(os.path.dirname(os.path.abspath(__file__)), 'experiments', args.model, args.act_cache_dir))
++            os.path.join(_experiments_root(), args.model, args.act_cache_dir))
+     config_logging(os.path.join(args.save_path, f'{args.save_name}.log'))
+     if args.load_qmodel_path:
+         qmodel_dir = os.path.join(
+-            os.path.dirname(os.path.abspath(__file__)),
+-            'experiments',
++            _experiments_root(),
+             args.model,
+             'checkpoint',
+         )
+@@ -724,8 +730,7 @@
+             args.load_qmodel_path = os.path.join(qmodel_dir, load_name)
+     if args.save_qmodel_path:
+         qmodel_dir = os.path.join(
+-            os.path.dirname(os.path.abspath(__file__)),
+-            'experiments',
++            _experiments_root(),
+             args.model,
+             'checkpoint',
+         )

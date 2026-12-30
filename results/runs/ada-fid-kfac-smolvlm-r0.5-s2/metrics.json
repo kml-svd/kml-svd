@@ -1,0 +1,46 @@
+{
+ "scores": {},
+ "eval_seconds": {},
+ "compress_seconds": 42.58224701881409,
+ "total_seconds": 401.1426272392273,
+ "peak_gpu_memory_gb": 5.103453159332275,
+ "compress_peak_gpu_memory_gb": 4.406861305236816,
+ "fidelity": {
+  "sqa": {
+   "sequences": 256,
+   "response_tokens": 40561,
+   "kl_per_token": 1.2975512637265216,
+   "same_token": 0.5435516875816672,
+   "ce_increase_per_token": 1.1822062812706207
+  },
+  "coco": {
+   "sequences": 128,
+   "response_tokens": 6280,
+   "kl_per_token": 1.3230327470083925,
+   "same_token": 0.49601910828025475,
+   "ce_increase_per_token": 1.5949298884306102
+  }
+ },
+ "details": {
+  "per_question": [],
+  "predictions": [],
+  "ranks": false
+ },
+ "factors": {
+  "history": [
+   {
+    "pass": 0,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 378670,
+    "response_tokens": 39510,
+    "seconds": 167.06018376350403
+   }
+  ],
+  "seconds": 167.06709909439087,
+  "group_weights": null,
+  "shrinkage": null,
+  "max_diag_shift": 9.999999999999999e-06
+ },
+ "family": "smolvlm"
+}

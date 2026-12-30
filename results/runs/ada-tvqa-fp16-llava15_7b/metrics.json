@@ -1,0 +1,25 @@
+{
+ "scores": {
+  "TextVQA_VAL": {
+   "Overall": {
+    "0": 21.894
+   }
+  }
+ },
+ "eval_seconds": {
+  "TextVQA_VAL": 1910.1153542995453
+ },
+ "compress_seconds": null,
+ "total_seconds": 1936.806759595871,
+ "peak_gpu_memory_gb": 13.559846878051758,
+ "compress_peak_gpu_memory_gb": null,
+ "details": {
+  "per_question": [
+   "TextVQA_VAL"
+  ],
+  "predictions": [
+   "TextVQA_VAL"
+  ],
+  "ranks": false
+ }
+}

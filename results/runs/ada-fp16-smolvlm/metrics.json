@@ -1,0 +1,142 @@
+{
+ "scores": {
+  "ScienceQA_TEST": {
+   "0": {
+    "split": "test",
+    "Overall": 0.8453148239960337,
+    "Adaptations": 0.8877551020408163,
+    "Ancient Egypt and Kush": 1.0,
+    "Ancient Mesopotamia": 1.0,
+    "Animals": 0.5,
+    "Astronomy": 0.75,
+    "Atoms and molecules": 0.8717948717948718,
+    "Basic economic principles": 1.0,
+    "Cells": 1.0,
+    "Chemical reactions": 1.0,
+    "Cities": 0.75,
+    "Classification": 0.9113924050632911,
+    "Classification and scientific names": 0.9782608695652174,
+    "Climate change": 1.0,
+    "Colonial America": 0.9736842105263158,
+    "Context clues": 0.6,
+    "Descriptive details": 0.6666666666666666,
+    "Designing experiments": 0.9041095890410958,
+    "Domain-specific vocabulary": 0.75,
+    "Early 19th century American history": 1.0,
+    "Earth events": 1.0,
+    "Ecological interactions": 0.8333333333333334,
+    "Ecosystems": 0.8082191780821918,
+    "Engineering practices": 0.9272727272727272,
+    "English colonies in North America": 1.0,
+    "Force and motion": 0.7222222222222222,
+    "Fossils": 0.6818181818181818,
+    "Genes to traits": 0.2894736842105263,
+    "Geography": 0.9047619047619048,
+    "Government": 1.0,
+    "Greece": 1.0,
+    "Independent reading comprehension": 1.0,
+    "Informational texts: level 1": 1.0,
+    "Kinetic and potential energy": 0.0,
+    "Magnets": 0.6,
+    "Maps": 0.8913043478260869,
+    "Materials": 0.916083916083916,
+    "Medieval Asia": 0.5,
+    "Oceania: geography": 1.0,
+    "Oceans and continents": 1.0,
+    "Oceans and continents\t": 1.0,
+    "Particle motion and energy": 0.7804878048780488,
+    "Persuasive strategies": 0.7272727272727273,
+    "Photosynthesis": 1.0,
+    "Physical Geography": 1.0,
+    "Plant reproduction": 0.8333333333333334,
+    "Plants": 0.5,
+    "Plate tectonics": 1.0,
+    "Read-alone texts": 1.0,
+    "Rocks and minerals": 0.7931034482758621,
+    "Scientific names": 0.96875,
+    "Solutions": 0.7592592592592593,
+    "State capitals": 0.9935897435897436,
+    "States": 0.6111111111111112,
+    "States of matter": 0.8214285714285714,
+    "The American Revolution": 1.0,
+    "The Americas: geography": 0.9777777777777777,
+    "The Antebellum period": 1.0,
+    "The Civil War and Reconstruction": 1.0,
+    "Thermal energy": 0.45454545454545453,
+    "Topographic maps": 1.0,
+    "Velocity, acceleration, and forces": 0.16129032258064516,
+    "Visual elements": 0.7777777777777778,
+    "Water cycle": 1.0,
+    "Weather and climate": 0.7068965517241379,
+    "World religions": 0.0
+   }
+  },
+  "POPE": {
+   "0": {
+    "split": "Overall",
+    "Overall": 83.7727441515039,
+    "acc": 85.43333333333332,
+    "precision": 94.55155071248952,
+    "recall": 75.2
+   },
+   "1": {
+    "split": "random",
+    "Overall": 85.29300567107751,
+    "acc": 87.03333333333333,
+    "precision": 98.51528384279476,
+    "recall": 75.2
+   },
+   "2": {
+    "split": "popular",
+    "Overall": 83.80386329866272,
+    "acc": 85.46666666666667,
+    "precision": 94.63087248322147,
+    "recall": 75.2
+   },
+   "3": {
+    "split": "adversarial",
+    "Overall": 82.27571115973743,
+    "acc": 83.8,
+    "precision": 90.82125603864735,
+    "recall": 75.2
+   }
+  },
+  "SEEDBench_IMG": {
+   "0": {
+    "split": "none",
+    "Overall": 0.6843029792017987,
+    "Instance Attributes": 0.7180038718003872,
+    "Instance Identity": 0.7285636264336428,
+    "Instance Interaction": 0.6701030927835051,
+    "Instance Location": 0.5378323108384458,
+    "Instances Counting": 0.6187167960768287,
+    "Scene Understanding": 0.7545915136162128,
+    "Spatial Relation": 0.4474885844748858,
+    "Text Understanding": 0.47619047619047616,
+    "Visual Reasoning": 0.7401812688821753
+   }
+  }
+ },
+ "eval_seconds": {
+  "ScienceQA_TEST": 831.1198902130127,
+  "POPE": 1523.1007680892944,
+  "SEEDBench_IMG": 4445.2965133190155
+ },
+ "compress_seconds": null,
+ "total_seconds": 6811.768326044083,
+ "peak_gpu_memory_gb": 4.714572429656982,
+ "compress_peak_gpu_memory_gb": null,
+ "details": {
+  "per_question": [
+   "ScienceQA_TEST",
+   "POPE",
+   "SEEDBench_IMG"
+  ],
+  "predictions": [
+   "ScienceQA_TEST",
+   "POPE",
+   "SEEDBench_IMG"
+  ],
+  "ranks": false
+ }
+}

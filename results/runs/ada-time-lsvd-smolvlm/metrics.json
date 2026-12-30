@@ -1,0 +1,13 @@
+{
+ "scores": {},
+ "eval_seconds": {},
+ "compress_seconds": 388.38833379745483,
+ "total_seconds": 399.7684278488159,
+ "peak_gpu_memory_gb": 11.677961349487305,
+ "compress_peak_gpu_memory_gb": 11.677961349487305,
+ "details": {
+  "per_question": [],
+  "predictions": [],
+  "ranks": false
+ }
+}

@@ -1,0 +1,25 @@
+# Predicted and measured loss of every head on held-out problems (predicted.pdf, supp_loss.tex).
+ada-loss-kfac-smolvlm-r0.5           --model smolvlm --ratio 0.5 --seed 0 --factors kfac --fidelity full
+ada-loss-kfac-llava15_7b-r0.5        --model llava15_7b --ratio 0.5 --seed 0 --factors kfac --grad-checkpoint --fidelity full
+ada-loss-kfac-llavanext_7b-r0.5      --model llavanext_7b --ratio 0.5 --seed 0 --factors kfac --grad-checkpoint --fidelity full
+ada-loss-kfac-llavanext_13b-r0.5     --model llavanext_13b --ratio 0.5 --seed 0 --factors kfac --grad-checkpoint --fidelity full
+ada-loss-kfac-qwen2vl_7b-r0.5        --model qwen2vl_7b --ratio 0.5 --seed 0 --factors kfac --grad-checkpoint --fidelity full
+ada-loss-kfac-qwen25vl_7b-r0.5       --model qwen25vl_7b --ratio 0.5 --seed 0 --factors kfac --grad-checkpoint --fidelity full
+ada-loss-kl-smolvlm-r0.5             --model smolvlm --ratio 0.5 --seed 0 --factors kl --fidelity full
+ada-loss-kl-llava15_7b-r0.5          --model llava15_7b --ratio 0.5 --seed 0 --factors kl --grad-checkpoint --fidelity full
+ada-loss-kl-llavanext_7b-r0.5        --model llavanext_7b --ratio 0.5 --seed 0 --factors kl --grad-checkpoint --fidelity full
+ada-loss-kl-llavanext_13b-r0.5       --model llavanext_13b --ratio 0.5 --seed 0 --factors kl --grad-checkpoint --fidelity full
+ada-loss-kl-qwen2vl_7b-r0.5          --model qwen2vl_7b --ratio 0.5 --seed 0 --factors kl --grad-checkpoint --fidelity full
+ada-loss-kl-qwen25vl_7b-r0.5         --model qwen25vl_7b --ratio 0.5 --seed 0 --factors kl --grad-checkpoint --fidelity full
+ada-loss-nkp-smolvlm-r0.5            --model smolvlm --ratio 0.5 --seed 0 --factors nkp --fidelity full
+ada-loss-nkp-llava15_7b-r0.5         --model llava15_7b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --fidelity full
+ada-loss-nkp-llavanext_7b-r0.5       --model llavanext_7b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --fidelity full
+ada-loss-nkp-llavanext_13b-r0.5      --model llavanext_13b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --fidelity full
+ada-loss-nkp-qwen2vl_7b-r0.5         --model qwen2vl_7b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --fidelity full
+ada-loss-nkp-qwen25vl_7b-r0.5        --model qwen25vl_7b --ratio 0.5 --seed 0 --factors nkp --grad-checkpoint --fidelity full
+ada-loss-skl_both-smolvlm-r0.5       --model smolvlm --ratio 0.5 --seed 0 --factors skl --targets both --fidelity full
+ada-loss-skl_both-llava15_7b-r0.5    --model llava15_7b --ratio 0.5 --seed 0 --factors skl --targets both --grad-checkpoint --fidelity full
+ada-loss-skl_both-llavanext_7b-r0.5  --model llavanext_7b --ratio 0.5 --seed 0 --factors skl --targets both --grad-checkpoint --fidelity full
+ada-loss-skl_both-llavanext_13b-r0.5 --model llavanext_13b --ratio 0.5 --seed 0 --factors skl --targets both --grad-checkpoint --fidelity full
+ada-loss-skl_both-qwen2vl_7b-r0.5    --model qwen2vl_7b --ratio 0.5 --seed 0 --factors skl --targets both --grad-checkpoint --fidelity full
+ada-loss-skl_both-qwen25vl_7b-r0.5   --model qwen25vl_7b --ratio 0.5 --seed 0 --factors skl --targets both --grad-checkpoint --fidelity full

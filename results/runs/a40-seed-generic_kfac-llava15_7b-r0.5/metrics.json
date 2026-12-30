@@ -1,0 +1,56 @@
+{
+ "scores": {
+  "SEEDBench_IMG": {
+   "0": {
+    "split": "none",
+    "Overall": 0.5914137155705452,
+    "Instance Attributes": 0.6508926650892665,
+    "Instance Identity": 0.628618241398143,
+    "Instance Interaction": 0.7216494845360825,
+    "Instance Location": 0.5347648261758691,
+    "Instances Counting": 0.3228442991418063,
+    "Scene Understanding": 0.7124762507916402,
+    "Spatial Relation": 0.4931506849315068,
+    "Text Understanding": 0.4642857142857143,
+    "Visual Reasoning": 0.7371601208459214
+   }
+  }
+ },
+ "eval_seconds": {
+  "SEEDBench_IMG": 5796.383980512619
+ },
+ "compress_seconds": 122.13532137870789,
+ "total_seconds": 5924.360691308975,
+ "peak_gpu_memory_gb": 13.982397079467773,
+ "details": {
+  "per_question": [
+   "SEEDBench_IMG"
+  ],
+  "ranks": true,
+  "predictions": [
+   "SEEDBench_IMG"
+  ]
+ },
+ "factors": {
+  "history": [
+   {
+    "pass": 0,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 178312,
+    "response_tokens": 17480,
+    "seconds": 171.77952909469604
+   }
+  ],
+  "seconds": 172.28810000419617,
+  "group_weights": null,
+  "shrinkage": null,
+  "max_diag_shift": 9.999999999999999e-06
+ },
+ "targets": {
+  "positions": 0,
+  "agree_with_label": 0,
+  "calls": 0
+ },
+ "family": "llava15"
+}

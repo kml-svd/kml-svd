@@ -1,0 +1,42 @@
+{
+ "scores": {
+  "TextVQA_VAL": {
+   "Overall": {
+    "0": 44.483999999999995
+   }
+  }
+ },
+ "eval_seconds": {
+  "TextVQA_VAL": 5308.419803380966
+ },
+ "compress_seconds": 132.6305570602417,
+ "total_seconds": 5461.470039844513,
+ "peak_gpu_memory_gb": 18.50759744644165,
+ "compress_peak_gpu_memory_gb": 16.077789783477783,
+ "details": {
+  "per_question": [
+   "TextVQA_VAL"
+  ],
+  "predictions": [
+   "TextVQA_VAL"
+  ],
+  "ranks": true
+ },
+ "factors": {
+  "history": [
+   {
+    "pass": 0,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 402347,
+    "response_tokens": 40752,
+    "seconds": 426.5394866466522
+   }
+  ],
+  "seconds": 426.5470736026764,
+  "group_weights": null,
+  "shrinkage": null,
+  "max_diag_shift": 9.999999999999999e-06
+ },
+ "family": "qwen2vl"
+}

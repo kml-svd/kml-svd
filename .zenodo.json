@@ -1,0 +1,21 @@
+{
+  "title": "KML-SVD: code, run outputs and scripts for \"Kullback-Leibler-nearest Kronecker factors for faithful low-rank compression of vision-language models\"",
+  "upload_type": "software",
+  "description": "<p>Loss-aware low-rank compression of vision-language models with Kronecker factors fitted by maximum likelihood (KML-SVD): the code, the outputs of every run behind the paper, and the scripts that rebuild its tables and figures from them.</p>",
+  "creators": [
+    {
+      "name": "Pham, Van Tien",
+      "affiliation": "Ton Duc Thang University, Ho Chi Minh City, Vietnam",
+      "orcid": "0000-0003-3890-7188"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "vision-language models",
+    "model compression",
+    "low-rank approximation",
+    "Fisher information",
+    "Kronecker product",
+    "maximum likelihood"
+  ]
+}

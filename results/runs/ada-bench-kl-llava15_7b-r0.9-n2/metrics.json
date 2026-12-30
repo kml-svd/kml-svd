@@ -1,0 +1,111 @@
+{
+ "scores": {},
+ "eval_seconds": {},
+ "compress_seconds": 80.60748219490051,
+ "total_seconds": 191.72320365905762,
+ "peak_gpu_memory_gb": 16.664681911468506,
+ "compress_peak_gpu_memory_gb": 13.98210334777832,
+ "bench": {
+  "family": "llava15",
+  "low_rank": true,
+  "unwrapped": 224,
+  "new_tokens": 64,
+  "full": {
+   "weight_bytes": 13813436416,
+   "same_first_token": 16,
+   "same_8_tokens": 16,
+   "batch1": {
+    "batch": 1,
+    "prompts": 16,
+    "prompt_tokens": 732.0625,
+    "prefill_ms": 87.09414987606579,
+    "decode_ms": 23.356831407808286,
+    "decode_median_ms": 23.12816202174872,
+    "kv_bytes_per_token": 524288.0,
+    "kv_mb": 397.53125,
+    "peak_gb": 13.556309700012207
+   },
+   "batch8": {
+    "batch": 8,
+    "prompts": 4,
+    "prompt_tokens": 814,
+    "prefill_ms": 1090.862220240524,
+    "decode_ms": 36.833438452237125,
+    "decode_median_ms": 36.52466999483295,
+    "kv_bytes_per_token": 524288.0,
+    "kv_mb": 3508.0,
+    "peak_gb": 17.516591548919678
+   }
+  },
+  "latent": {
+   "weight_bytes": 13813436416,
+   "same_first_token": 16,
+   "same_8_tokens": 16,
+   "batch1": {
+    "batch": 1,
+    "prompts": 16,
+    "prompt_tokens": 732.0625,
+    "prefill_ms": 93.55151324780309,
+    "decode_ms": 25.422953122971293,
+    "decode_median_ms": 25.49848853959702,
+    "kv_bytes_per_token": 457472.0,
+    "kv_mb": 346.8693084716797,
+    "peak_gb": 13.49600887298584
+   },
+   "batch8": {
+    "batch": 8,
+    "prompts": 4,
+    "prompt_tokens": 814,
+    "prefill_ms": 1095.9673394972924,
+    "decode_ms": 43.95369815895157,
+    "decode_median_ms": 43.381797993788496,
+    "kv_bytes_per_token": 457472.0,
+    "kv_mb": 3060.935546875,
+    "peak_gb": 17.034085273742676
+   }
+  },
+  "parameters": {
+   "total": 6901561344,
+   "qkv": 1449271296
+  },
+  "gpu": "NVIDIA RTX 6000 Ada Generation"
+ },
+ "details": {
+  "per_question": [],
+  "predictions": [],
+  "ranks": false
+ },
+ "factors": {
+  "history": [
+   {
+    "pass": 0,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 221311,
+    "response_tokens": 42643,
+    "seconds": 112.43721342086792
+   },
+   {
+    "pass": 1,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 221311,
+    "response_tokens": 42643,
+    "seconds": 252.28778743743896
+   },
+   {
+    "pass": 2,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 221311,
+    "response_tokens": 42643,
+    "seconds": 392.21217608451843
+   }
+  ],
+  "seconds": 392.21217608451843,
+  "group_weights": null,
+  "shrinkage": null,
+  "max_diag_shift": 1e-06
+ },
+ "family": "llava15"
+}

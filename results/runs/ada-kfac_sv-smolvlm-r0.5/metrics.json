@@ -1,0 +1,108 @@
+{
+ "scores": {
+  "ScienceQA_TEST": {
+   "0": {
+    "split": "test",
+    "Overall": 0.7530986613782846,
+    "Adaptations": 0.8469387755102041,
+    "Ancient Egypt and Kush": 0.0,
+    "Ancient Mesopotamia": 1.0,
+    "Animals": 0.5,
+    "Astronomy": 0.5,
+    "Atoms and molecules": 0.7692307692307693,
+    "Basic economic principles": 0.8309859154929577,
+    "Cells": 1.0,
+    "Chemical reactions": 1.0,
+    "Cities": 0.8333333333333334,
+    "Classification": 0.6708860759493671,
+    "Classification and scientific names": 0.8478260869565217,
+    "Climate change": 1.0,
+    "Colonial America": 0.9210526315789473,
+    "Context clues": 0.4,
+    "Descriptive details": 0.6666666666666666,
+    "Designing experiments": 0.9452054794520548,
+    "Domain-specific vocabulary": 1.0,
+    "Early 19th century American history": 1.0,
+    "Earth events": 1.0,
+    "Ecological interactions": 0.4166666666666667,
+    "Ecosystems": 0.726027397260274,
+    "Engineering practices": 0.7636363636363637,
+    "English colonies in North America": 0.9230769230769231,
+    "Force and motion": 0.6111111111111112,
+    "Fossils": 0.6818181818181818,
+    "Genes to traits": 0.2894736842105263,
+    "Geography": 0.7857142857142857,
+    "Government": 1.0,
+    "Greece": 1.0,
+    "Independent reading comprehension": 1.0,
+    "Informational texts: level 1": 0.8,
+    "Kinetic and potential energy": 0.0,
+    "Magnets": 0.4727272727272727,
+    "Maps": 0.7391304347826086,
+    "Materials": 0.8811188811188811,
+    "Medieval Asia": 0.5,
+    "Oceania: geography": 0.7843137254901961,
+    "Oceans and continents": 1.0,
+    "Oceans and continents\t": 1.0,
+    "Particle motion and energy": 0.7073170731707317,
+    "Persuasive strategies": 0.9090909090909091,
+    "Photosynthesis": 1.0,
+    "Physical Geography": 1.0,
+    "Plant reproduction": 0.6666666666666666,
+    "Plants": 0.3333333333333333,
+    "Plate tectonics": 0.6666666666666666,
+    "Read-alone texts": 0.5,
+    "Rocks and minerals": 0.5172413793103449,
+    "Scientific names": 0.90625,
+    "Solutions": 0.5370370370370371,
+    "State capitals": 0.9583333333333334,
+    "States": 0.6666666666666666,
+    "States of matter": 0.8214285714285714,
+    "The American Revolution": 1.0,
+    "The Americas: geography": 0.6666666666666666,
+    "The Antebellum period": 1.0,
+    "The Civil War and Reconstruction": 1.0,
+    "Thermal energy": 0.4090909090909091,
+    "Topographic maps": 1.0,
+    "Velocity, acceleration, and forces": 0.24193548387096775,
+    "Visual elements": 1.0,
+    "Water cycle": 1.0,
+    "Weather and climate": 0.4482758620689655,
+    "World religions": 0.0
+   }
+  }
+ },
+ "eval_seconds": {
+  "ScienceQA_TEST": 1401.9629938602448
+ },
+ "compress_seconds": 74.80619430541992,
+ "total_seconds": 1485.5230975151062,
+ "peak_gpu_memory_gb": 4.441201686859131,
+ "compress_peak_gpu_memory_gb": 4.406861305236816,
+ "details": {
+  "per_question": [
+   "ScienceQA_TEST"
+  ],
+  "predictions": [
+   "ScienceQA_TEST"
+  ],
+  "ranks": true
+ },
+ "factors": {
+  "history": [
+   {
+    "pass": 0,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 385062,
+    "response_tokens": 38227,
+    "seconds": 128.39206337928772
+   }
+  ],
+  "seconds": 128.39206337928772,
+  "group_weights": null,
+  "shrinkage": null,
+  "max_diag_shift": 9.999999999999999e-06
+ },
+ "family": "smolvlm"
+}

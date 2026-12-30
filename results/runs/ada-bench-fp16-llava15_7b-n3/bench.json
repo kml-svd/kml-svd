@@ -1,0 +1,36 @@
+{
+ "family": "llava15",
+ "low_rank": false,
+ "unwrapped": 224,
+ "new_tokens": 64,
+ "uncompressed": {
+  "weight_bytes": 14125805568,
+  "batch1": {
+   "batch": 1,
+   "prompts": 16,
+   "prompt_tokens": 732.0625,
+   "prefill_ms": 81.32843550265534,
+   "decode_ms": 22.44053753666877,
+   "decode_median_ms": 22.255043004406616,
+   "kv_bytes_per_token": 524288.0,
+   "kv_mb": 397.53125,
+   "peak_gb": 13.739511489868164
+  },
+  "batch8": {
+   "batch": 8,
+   "prompts": 4,
+   "prompt_tokens": 814,
+   "prefill_ms": 994.5172107545659,
+   "decode_ms": 35.602463750004226,
+   "decode_median_ms": 35.29266198165715,
+   "kv_bytes_per_token": 524288.0,
+   "kv_mb": 3508.0,
+   "peak_gb": 17.699793338775635
+  }
+ },
+ "parameters": {
+  "total": 7062902784,
+  "qkv": 1610612736
+ },
+ "gpu": "NVIDIA RTX 6000 Ada Generation"
+}

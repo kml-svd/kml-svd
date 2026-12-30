@@ -1,0 +1,49 @@
+{
+ "scores": {},
+ "eval_seconds": {},
+ "compress_seconds": null,
+ "total_seconds": 152.4679455757141,
+ "peak_gpu_memory_gb": 35.23200798034668,
+ "compress_peak_gpu_memory_gb": null,
+ "bench": {
+  "family": "llavanext",
+  "low_rank": false,
+  "unwrapped": 280,
+  "new_tokens": 64,
+  "uncompressed": {
+   "weight_bytes": 26702999552,
+   "batch1": {
+    "batch": 1,
+    "prompts": 16,
+    "prompt_tokens": 1838.9375,
+    "prefill_ms": 507.6047469374316,
+    "decode_ms": 42.48463250902234,
+    "decode_median_ms": 42.700089019490406,
+    "kv_bytes_per_token": 819200.0,
+    "kv_mb": 1485.888671875,
+    "peak_gb": 27.063879013061523
+   },
+   "batch8": {
+    "batch": 8,
+    "prompts": 4,
+    "prompt_tokens": 1966.25,
+    "prefill_ms": 4564.888966997387,
+    "decode_ms": 99.4663919208549,
+    "decode_median_ms": 100.09822246502154,
+    "kv_bytes_per_token": 819200.0,
+    "kv_mb": 12682.8125,
+    "peak_gb": 42.08133411407471
+   }
+  },
+  "parameters": {
+   "total": 13351499776,
+   "qkv": 3145728000
+  },
+  "gpu": "NVIDIA RTX 6000 Ada Generation"
+ },
+ "details": {
+  "per_question": [],
+  "predictions": [],
+  "ranks": false
+ }
+}

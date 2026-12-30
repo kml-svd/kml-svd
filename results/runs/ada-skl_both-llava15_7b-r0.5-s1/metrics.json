@@ -1,0 +1,170 @@
+{
+ "scores": {
+  "ScienceQA_TEST": {
+   "0": {
+    "split": "test",
+    "Overall": 0.6698066435299951,
+    "Adaptations": 0.8163265306122449,
+    "Ancient Egypt and Kush": 1.0,
+    "Ancient Mesopotamia": 0.5,
+    "Animals": 1.0,
+    "Astronomy": 0.4444444444444444,
+    "Atoms and molecules": 0.717948717948718,
+    "Basic economic principles": 0.3380281690140845,
+    "Cells": 1.0,
+    "Chemical reactions": 1.0,
+    "Cities": 0.5,
+    "Classification": 0.8734177215189873,
+    "Classification and scientific names": 0.8478260869565217,
+    "Climate change": 1.0,
+    "Colonial America": 0.4473684210526316,
+    "Context clues": 0.6,
+    "Descriptive details": 0.6666666666666666,
+    "Designing experiments": 0.9315068493150684,
+    "Domain-specific vocabulary": 0.75,
+    "Early 19th century American history": 1.0,
+    "Earth events": 1.0,
+    "Ecological interactions": 0.5,
+    "Ecosystems": 0.7671232876712328,
+    "Engineering practices": 0.9636363636363636,
+    "English colonies in North America": 0.5897435897435898,
+    "Force and motion": 0.6666666666666666,
+    "Fossils": 0.6818181818181818,
+    "Genes to traits": 0.13157894736842105,
+    "Geography": 0.6428571428571429,
+    "Government": 1.0,
+    "Greece": 1.0,
+    "Independent reading comprehension": 1.0,
+    "Informational texts: level 1": 0.8,
+    "Kinetic and potential energy": 1.0,
+    "Magnets": 0.38181818181818183,
+    "Maps": 0.41304347826086957,
+    "Materials": 0.7412587412587412,
+    "Medieval Asia": 0.0,
+    "Oceania: geography": 0.21568627450980393,
+    "Oceans and continents": 1.0,
+    "Oceans and continents\t": 1.0,
+    "Particle motion and energy": 0.1951219512195122,
+    "Persuasive strategies": 0.6363636363636364,
+    "Photosynthesis": 1.0,
+    "Physical Geography": 0.7254901960784313,
+    "Plant reproduction": 0.6666666666666666,
+    "Plants": 0.8333333333333334,
+    "Plate tectonics": 1.0,
+    "Read-alone texts": 1.0,
+    "Rocks and minerals": 0.7241379310344828,
+    "Scientific names": 0.90625,
+    "Solutions": 0.3333333333333333,
+    "State capitals": 0.9871794871794872,
+    "States": 0.5,
+    "States of matter": 0.6785714285714286,
+    "The American Revolution": 0.75,
+    "The Americas: geography": 0.35555555555555557,
+    "The Antebellum period": 1.0,
+    "The Civil War and Reconstruction": 1.0,
+    "Thermal energy": 0.6363636363636364,
+    "Topographic maps": 1.0,
+    "Velocity, acceleration, and forces": 0.3709677419354839,
+    "Visual elements": 0.5555555555555556,
+    "Water cycle": 1.0,
+    "Weather and climate": 0.5,
+    "World religions": 1.0
+   }
+  },
+  "POPE": {
+   "0": {
+    "split": "Overall",
+    "Overall": 77.24665391969407,
+    "acc": 79.77777777777779,
+    "precision": 90.5829596412556,
+    "recall": 67.33333333333333
+   },
+   "1": {
+    "split": "adversarial",
+    "Overall": 75.06503158677073,
+    "acc": 77.13333333333333,
+    "precision": 84.80268681780016,
+    "recall": 67.33333333333333
+   },
+   "2": {
+    "split": "random",
+    "Overall": 79.1226008617313,
+    "acc": 82.13333333333334,
+    "precision": 95.91642924976259,
+    "recall": 67.33333333333333
+   },
+   "3": {
+    "split": "popular",
+    "Overall": 77.66243752402923,
+    "acc": 80.06666666666666,
+    "precision": 91.73478655767484,
+    "recall": 67.33333333333333
+   }
+  },
+  "TextVQA_VAL": {
+   "Overall": {
+    "0": 18.898
+   }
+  }
+ },
+ "eval_seconds": {
+  "ScienceQA_TEST": 810.5063462257385,
+  "POPE": 1931.029625415802,
+  "TextVQA_VAL": 2493.070866584778
+ },
+ "compress_seconds": 1791.3859734535217,
+ "total_seconds": 7083.8312883377075,
+ "peak_gpu_memory_gb": 20.719746589660645,
+ "compress_peak_gpu_memory_gb": 20.719746589660645,
+ "details": {
+  "per_question": [
+   "ScienceQA_TEST",
+   "POPE",
+   "TextVQA_VAL"
+  ],
+  "predictions": [
+   "ScienceQA_TEST",
+   "POPE",
+   "TextVQA_VAL"
+  ],
+  "ranks": true
+ },
+ "factors": {
+  "history": [
+   {
+    "pass": 0,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 223432,
+    "response_tokens": 45463,
+    "seconds": 252.0962917804718
+   },
+   {
+    "pass": 1,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 223432,
+    "response_tokens": 45463,
+    "seconds": 615.6844906806946
+   },
+   {
+    "pass": 2,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 223432,
+    "response_tokens": 45463,
+    "seconds": 977.5701668262482
+   }
+  ],
+  "seconds": 977.8231451511383,
+  "group_weights": null,
+  "shrinkage": null,
+  "max_diag_shift": 1e-06
+ },
+ "targets": {
+  "positions": 181852,
+  "agree_with_label": 106667,
+  "calls": 1024
+ },
+ "family": "llava15"
+}

@@ -1,0 +1,67 @@
+{
+ "scores": {
+  "POPE": {
+   "0": {
+    "split": "Overall",
+    "Overall": 2.8795811518324603,
+    "acc": 22.53333333333333,
+    "precision": 78.57142857142857,
+    "recall": 1.4666666666666666
+   },
+   "1": {
+    "split": "popular",
+    "Overall": 2.8795811518324603,
+    "acc": 21.366666666666667,
+    "precision": 78.57142857142857,
+    "recall": 1.4666666666666666
+   },
+   "2": {
+    "split": "random",
+    "Overall": 2.887139107611548,
+    "acc": 32.7,
+    "precision": 91.66666666666666,
+    "recall": 1.4666666666666666
+   },
+   "3": {
+    "split": "adversarial",
+    "Overall": 2.8720626631853783,
+    "acc": 13.533333333333333,
+    "precision": 68.75,
+    "recall": 1.4666666666666666
+   }
+  }
+ },
+ "eval_seconds": {
+  "POPE": 1391.940711259842
+ },
+ "compress_seconds": 77.7302565574646,
+ "total_seconds": 1474.68701338768,
+ "peak_gpu_memory_gb": 13.982397079467773,
+ "compress_peak_gpu_memory_gb": 13.982397079467773,
+ "details": {
+  "per_question": [
+   "POPE"
+  ],
+  "predictions": [
+   "POPE"
+  ],
+  "ranks": true
+ },
+ "factors": {
+  "history": [
+   {
+    "pass": 0,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 221311,
+    "response_tokens": 42643,
+    "seconds": 112.43721342086792
+   }
+  ],
+  "seconds": 112.43721342086792,
+  "group_weights": null,
+  "shrinkage": null,
+  "max_diag_shift": 9.999999999999999e-06
+ },
+ "family": "llava15"
+}

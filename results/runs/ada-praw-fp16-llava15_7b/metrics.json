@@ -1,0 +1,50 @@
+{
+ "scores": {
+  "POPE": {
+   "0": {
+    "split": "Overall",
+    "Overall": 80.04959702417854,
+    "acc": 81.3,
+    "precision": 90.54698457223002,
+    "recall": 71.73333333333333
+   },
+   "1": {
+    "split": "random",
+    "Overall": 81.94973343488195,
+    "acc": 83.7,
+    "precision": 95.5595026642984,
+    "recall": 71.73333333333333
+   },
+   "2": {
+    "split": "adversarial",
+    "Overall": 77.88635541078538,
+    "acc": 78.60000000000001,
+    "precision": 85.19398258115598,
+    "recall": 71.73333333333333
+   },
+   "3": {
+    "split": "popular",
+    "Overall": 80.4185351270553,
+    "acc": 81.6,
+    "precision": 91.49659863945578,
+    "recall": 71.73333333333333
+   }
+  }
+ },
+ "eval_seconds": {
+  "POPE": 1376.1884467601776
+ },
+ "compress_seconds": null,
+ "total_seconds": 1404.3749403953552,
+ "peak_gpu_memory_gb": 13.535465240478516,
+ "compress_peak_gpu_memory_gb": null,
+ "details": {
+  "per_question": [
+   "POPE"
+  ],
+  "predictions": [
+   "POPE"
+  ],
+  "ranks": false
+ }
+}

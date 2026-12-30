@@ -1,0 +1,51 @@
+{
+ "scores": {
+  "SEEDBench_IMG": {
+   "0": {
+    "split": "none",
+    "Overall": 0.5570545250140528,
+    "Instance Attributes": 0.6072273607227361,
+    "Instance Identity": 0.5734571272528672,
+    "Instance Interaction": 0.6494845360824743,
+    "Instance Location": 0.5296523517382413,
+    "Instances Counting": 0.2586841029832448,
+    "Scene Understanding": 0.7121595946801773,
+    "Spatial Relation": 0.4657534246575342,
+    "Text Understanding": 0.4166666666666667,
+    "Visual Reasoning": 0.7583081570996979
+   }
+  }
+ },
+ "eval_seconds": {
+  "SEEDBench_IMG": 5658.317433595657
+ },
+ "compress_seconds": 118.36614942550659,
+ "total_seconds": 5782.589221954346,
+ "peak_gpu_memory_gb": 13.982397079467773,
+ "details": {
+  "per_question": [
+   "SEEDBench_IMG"
+  ],
+  "ranks": true,
+  "predictions": [
+   "SEEDBench_IMG"
+  ]
+ },
+ "factors": {
+  "history": [
+   {
+    "pass": 0,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 221311,
+    "response_tokens": 42643,
+    "seconds": 188.13866567611694
+   }
+  ],
+  "seconds": 188.14659667015076,
+  "group_weights": null,
+  "shrinkage": null,
+  "max_diag_shift": 9.999999999999999e-06
+ },
+ "family": "llava15"
+}

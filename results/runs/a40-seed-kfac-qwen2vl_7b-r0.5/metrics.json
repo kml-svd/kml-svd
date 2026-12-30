@@ -1,0 +1,51 @@
+{
+ "scores": {
+  "SEEDBench_IMG": {
+   "0": {
+    "split": "none",
+    "Overall": 0.693999437886453,
+    "Instance Attributes": 0.7487631748763175,
+    "Instance Identity": 0.7121791370835608,
+    "Instance Interaction": 0.5979381443298969,
+    "Instance Location": 0.6400817995910021,
+    "Instances Counting": 0.664895790764201,
+    "Scene Understanding": 0.6855604813172894,
+    "Spatial Relation": 0.5205479452054794,
+    "Text Understanding": 0.7142857142857143,
+    "Visual Reasoning": 0.6465256797583081
+   }
+  }
+ },
+ "eval_seconds": {
+  "SEEDBench_IMG": 15466.684652805328
+ },
+ "compress_seconds": 65.892911195755,
+ "total_seconds": 15537.456969976425,
+ "peak_gpu_memory_gb": 16.077789783477783,
+ "details": {
+  "per_question": [
+   "SEEDBench_IMG"
+  ],
+  "predictions": [
+   "SEEDBench_IMG"
+  ],
+  "ranks": true
+ },
+ "factors": {
+  "history": [
+   {
+    "pass": 0,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 399516,
+    "response_tokens": 38359,
+    "seconds": 257.98504757881165
+   }
+  ],
+  "seconds": 257.98669385910034,
+  "group_weights": null,
+  "shrinkage": null,
+  "max_diag_shift": 9.999999999999999e-06
+ },
+ "family": "qwen2vl"
+}

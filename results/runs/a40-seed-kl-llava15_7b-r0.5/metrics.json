@@ -1,0 +1,67 @@
+{
+ "scores": {
+  "SEEDBench_IMG": {
+   "0": {
+    "split": "none",
+    "Overall": 0.5855817875210793,
+    "Instance Attributes": 0.6558399655839966,
+    "Instance Identity": 0.6411796832332058,
+    "Instance Interaction": 0.6288659793814433,
+    "Instance Location": 0.5521472392638037,
+    "Instances Counting": 0.2689006947282387,
+    "Scene Understanding": 0.7112096263457884,
+    "Spatial Relation": 0.4779299847792998,
+    "Text Understanding": 0.5,
+    "Visual Reasoning": 0.7552870090634441
+   }
+  }
+ },
+ "eval_seconds": {
+  "SEEDBench_IMG": 5633.251672029495
+ },
+ "compress_seconds": 123.1230902671814,
+ "total_seconds": 5762.582631111145,
+ "peak_gpu_memory_gb": 13.982397079467773,
+ "details": {
+  "per_question": [
+   "SEEDBench_IMG"
+  ],
+  "ranks": true,
+  "predictions": [
+   "SEEDBench_IMG"
+  ]
+ },
+ "factors": {
+  "history": [
+   {
+    "pass": 0,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 221311,
+    "response_tokens": 42643,
+    "seconds": 193.63573384284973
+   },
+   {
+    "pass": 1,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 221311,
+    "response_tokens": 42643,
+    "seconds": 422.6062710285187
+   },
+   {
+    "pass": 2,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 221311,
+    "response_tokens": 42643,
+    "seconds": 654.7115964889526
+   }
+  ],
+  "seconds": 657.7986114025116,
+  "group_weights": null,
+  "shrinkage": null,
+  "max_diag_shift": 1e-06
+ },
+ "family": "llava15"
+}

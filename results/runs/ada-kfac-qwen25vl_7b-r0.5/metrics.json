@@ -1,0 +1,145 @@
+{
+ "scores": {
+  "ScienceQA_TEST": {
+   "0": {
+    "split": "test",
+    "Overall": 0.8373822508676252,
+    "Adaptations": 0.9183673469387755,
+    "Ancient Egypt and Kush": 1.0,
+    "Ancient Mesopotamia": 1.0,
+    "Animals": 1.0,
+    "Astronomy": 0.5833333333333334,
+    "Atoms and molecules": 0.8974358974358975,
+    "Basic economic principles": 0.39436619718309857,
+    "Cells": 1.0,
+    "Chemical reactions": 1.0,
+    "Cities": 0.9166666666666666,
+    "Classification": 0.8734177215189873,
+    "Classification and scientific names": 1.0,
+    "Climate change": 1.0,
+    "Colonial America": 1.0,
+    "Context clues": 1.0,
+    "Descriptive details": 1.0,
+    "Designing experiments": 1.0,
+    "Domain-specific vocabulary": 0.25,
+    "Early 19th century American history": 1.0,
+    "Earth events": 1.0,
+    "Ecological interactions": 0.7916666666666666,
+    "Ecosystems": 0.7945205479452054,
+    "Engineering practices": 1.0,
+    "English colonies in North America": 0.9487179487179487,
+    "Force and motion": 0.7777777777777778,
+    "Fossils": 0.8636363636363636,
+    "Genes to traits": 0.23684210526315788,
+    "Geography": 1.0,
+    "Government": 1.0,
+    "Greece": 1.0,
+    "Independent reading comprehension": 1.0,
+    "Informational texts: level 1": 1.0,
+    "Kinetic and potential energy": 1.0,
+    "Magnets": 0.6272727272727273,
+    "Maps": 0.9565217391304348,
+    "Materials": 0.958041958041958,
+    "Medieval Asia": 1.0,
+    "Oceania: geography": 0.5098039215686274,
+    "Oceans and continents": 1.0,
+    "Oceans and continents\t": 1.0,
+    "Particle motion and energy": 0.8780487804878049,
+    "Persuasive strategies": 0.9090909090909091,
+    "Photosynthesis": 1.0,
+    "Physical Geography": 0.8627450980392157,
+    "Plant reproduction": 0.8333333333333334,
+    "Plants": 0.8333333333333334,
+    "Plate tectonics": 1.0,
+    "Read-alone texts": 1.0,
+    "Rocks and minerals": 1.0,
+    "Scientific names": 1.0,
+    "Solutions": 0.6111111111111112,
+    "State capitals": 0.9519230769230769,
+    "States": 1.0,
+    "States of matter": 1.0,
+    "The American Revolution": 1.0,
+    "The Americas: geography": 0.5777777777777777,
+    "The Antebellum period": 1.0,
+    "The Civil War and Reconstruction": 1.0,
+    "Thermal energy": 0.5909090909090909,
+    "Topographic maps": 1.0,
+    "Velocity, acceleration, and forces": 0.6774193548387096,
+    "Visual elements": 0.8888888888888888,
+    "Water cycle": 1.0,
+    "Weather and climate": 0.7931034482758621,
+    "World religions": 1.0
+   }
+  },
+  "POPE": {
+   "0": {
+    "split": "Overall",
+    "Overall": 74.18636995827538,
+    "acc": 79.37777777777778,
+    "precision": 99.14498141263941,
+    "recall": 59.266666666666666
+   },
+   "1": {
+    "split": "adversarial",
+    "Overall": 73.92931392931392,
+    "acc": 79.10000000000001,
+    "precision": 98.23204419889503,
+    "recall": 59.266666666666666
+   },
+   "2": {
+    "split": "popular",
+    "Overall": 74.23799582463465,
+    "acc": 79.43333333333334,
+    "precision": 99.32960893854748,
+    "recall": 59.266666666666666
+   },
+   "3": {
+    "split": "random",
+    "Overall": 74.39330543933053,
+    "acc": 79.60000000000001,
+    "precision": 99.8876404494382,
+    "recall": 59.266666666666666
+   }
+  },
+  "TextVQA_VAL": {
+   "Overall": {
+    "0": 42.02
+   }
+  }
+ },
+ "eval_seconds": {
+  "ScienceQA_TEST": 2222.4191751480103,
+  "POPE": 5495.827218055725,
+  "TextVQA_VAL": 5871.128391027451
+ },
+ "compress_seconds": 48.77661943435669,
+ "total_seconds": 5922.859316825867,
+ "peak_gpu_memory_gb": 18.52055597305298,
+ "compress_peak_gpu_memory_gb": 16.084482192993164,
+ "details": {
+  "per_question": [
+   "TextVQA_VAL"
+  ],
+  "predictions": [
+   "TextVQA_VAL"
+  ],
+  "ranks": true
+ },
+ "factors": {
+  "history": [
+   {
+    "pass": 0,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 399516,
+    "response_tokens": 38359,
+    "seconds": 419.8982653617859
+   }
+  ],
+  "seconds": 419.9036240577698,
+  "group_weights": null,
+  "shrinkage": null,
+  "max_diag_shift": 9.999999999999999e-06
+ },
+ "family": "qwen2vl"
+}

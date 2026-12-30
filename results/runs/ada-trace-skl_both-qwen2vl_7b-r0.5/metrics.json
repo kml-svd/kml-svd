@@ -1,0 +1,71 @@
+{
+ "scores": {},
+ "eval_seconds": {},
+ "compress_seconds": 49.394277811050415,
+ "total_seconds": 489.2576675415039,
+ "peak_gpu_memory_gb": 17.650871753692627,
+ "compress_peak_gpu_memory_gb": 16.077789783477783,
+ "fidelity": {
+  "heads": [
+   "27.q_proj.10",
+   "27.q_proj.13"
+  ],
+  "sqa": {
+   "sequences": 256,
+   "response_tokens": 40694,
+   "kl_per_token": 0.5752802896435384,
+   "same_token": 0.7893546960239839,
+   "ce_increase_per_token": 0.5425710180404418
+  },
+  "coco": {
+   "sequences": 128,
+   "response_tokens": 9935,
+   "kl_per_token": 0.5525041507658108,
+   "same_token": 0.7147458480120785,
+   "ce_increase_per_token": 0.5860186977624378
+  }
+ },
+ "details": {
+  "per_question": [],
+  "predictions": [],
+  "ranks": false
+ },
+ "factors": {
+  "history": [
+   {
+    "pass": 0,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 399516,
+    "response_tokens": 38359,
+    "seconds": 540.4371373653412
+   },
+   {
+    "pass": 1,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 399516,
+    "response_tokens": 38359,
+    "seconds": 1197.3654866218567
+   },
+   {
+    "pass": 2,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 399516,
+    "response_tokens": 38359,
+    "seconds": 1856.5151498317719
+   }
+  ],
+  "seconds": 1856.6079452037811,
+  "group_weights": null,
+  "shrinkage": null,
+  "max_diag_shift": 9.999999999999999e-06
+ },
+ "targets": {
+  "positions": 0,
+  "agree_with_label": 0,
+  "calls": 0
+ },
+ "family": "qwen2vl"
+}

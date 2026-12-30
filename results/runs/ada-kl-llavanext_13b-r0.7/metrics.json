@@ -1,0 +1,142 @@
+{
+ "scores": {
+  "ScienceQA_TEST": {
+   "0": {
+    "split": "test",
+    "Overall": 0.729300941993059,
+    "Adaptations": 0.8979591836734694,
+    "Ancient Egypt and Kush": 0.0,
+    "Ancient Mesopotamia": 1.0,
+    "Animals": 0.5,
+    "Astronomy": 0.5555555555555556,
+    "Atoms and molecules": 0.7948717948717948,
+    "Basic economic principles": 0.7323943661971831,
+    "Cells": 1.0,
+    "Chemical reactions": 1.0,
+    "Cities": 0.6666666666666666,
+    "Classification": 0.9240506329113924,
+    "Classification and scientific names": 1.0,
+    "Climate change": 1.0,
+    "Colonial America": 0.2894736842105263,
+    "Context clues": 0.6,
+    "Descriptive details": 1.0,
+    "Designing experiments": 1.0,
+    "Domain-specific vocabulary": 0.75,
+    "Early 19th century American history": 1.0,
+    "Earth events": 1.0,
+    "Ecological interactions": 0.4583333333333333,
+    "Ecosystems": 0.8082191780821918,
+    "Engineering practices": 1.0,
+    "English colonies in North America": 0.15384615384615385,
+    "Force and motion": 0.7777777777777778,
+    "Fossils": 0.7727272727272727,
+    "Genes to traits": 0.13157894736842105,
+    "Geography": 0.8571428571428571,
+    "Government": 1.0,
+    "Greece": 1.0,
+    "Independent reading comprehension": 1.0,
+    "Informational texts: level 1": 1.0,
+    "Kinetic and potential energy": 1.0,
+    "Magnets": 0.45454545454545453,
+    "Maps": 0.6956521739130435,
+    "Materials": 0.8391608391608392,
+    "Medieval Asia": 0.5,
+    "Oceania: geography": 0.2549019607843137,
+    "Oceans and continents": 0.8947368421052632,
+    "Oceans and continents\t": 1.0,
+    "Particle motion and energy": 0.4634146341463415,
+    "Persuasive strategies": 0.7272727272727273,
+    "Photosynthesis": 1.0,
+    "Physical Geography": 0.7254901960784313,
+    "Plant reproduction": 0.6666666666666666,
+    "Plants": 0.8333333333333334,
+    "Plate tectonics": 1.0,
+    "Read-alone texts": 1.0,
+    "Rocks and minerals": 0.8275862068965517,
+    "Scientific names": 0.96875,
+    "Solutions": 0.5740740740740741,
+    "State capitals": 0.9326923076923077,
+    "States": 0.5555555555555556,
+    "States of matter": 0.8214285714285714,
+    "The American Revolution": 1.0,
+    "The Americas: geography": 0.26666666666666666,
+    "The Antebellum period": 1.0,
+    "The Civil War and Reconstruction": 1.0,
+    "Thermal energy": 0.6363636363636364,
+    "Topographic maps": 1.0,
+    "Velocity, acceleration, and forces": 0.3870967741935484,
+    "Visual elements": 0.8888888888888888,
+    "Water cycle": 1.0,
+    "Weather and climate": 0.6724137931034483,
+    "World religions": 0.0
+   }
+  },
+  "SEEDBench_IMG": {
+   "0": {
+    "split": "none",
+    "Overall": 0.71367341202923,
+    "Instance Attributes": 0.7472574747257474,
+    "Instance Identity": 0.7438558164937192,
+    "Instance Interaction": 0.7319587628865979,
+    "Instance Location": 0.6513292433537833,
+    "Instances Counting": 0.6256640784634246,
+    "Scene Understanding": 0.7678910702976568,
+    "Spatial Relation": 0.5601217656012176,
+    "Text Understanding": 0.4166666666666667,
+    "Visual Reasoning": 0.7673716012084593
+   }
+  }
+ },
+ "eval_seconds": {
+  "ScienceQA_TEST": 1295.0291850566864,
+  "SEEDBench_IMG": 11864.52455496788
+ },
+ "compress_seconds": 212.21422910690308,
+ "total_seconds": 13394.479089021683,
+ "peak_gpu_memory_gb": 26.272951126098633,
+ "compress_peak_gpu_memory_gb": 26.272951126098633,
+ "details": {
+  "per_question": [
+   "ScienceQA_TEST",
+   "SEEDBench_IMG"
+  ],
+  "predictions": [
+   "ScienceQA_TEST",
+   "SEEDBench_IMG"
+  ],
+  "ranks": true
+ },
+ "factors": {
+  "history": [
+   {
+    "pass": 0,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 491162,
+    "response_tokens": 42899,
+    "seconds": 470.03850078582764
+   },
+   {
+    "pass": 1,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 491162,
+    "response_tokens": 42899,
+    "seconds": 1042.3454825878143
+   },
+   {
+    "pass": 2,
+    "samples": 256,
+    "skipped": 0,
+    "tokens": 491162,
+    "response_tokens": 42899,
+    "seconds": 1613.568933725357
+   }
+  ],
+  "seconds": 1613.568933725357,
+  "group_weights": null,
+  "shrinkage": null,
+  "max_diag_shift": 0.001
+ },
+ "family": "llavanext"
+}

@@ -1,0 +1,35 @@
+{
+ "scores": {
+  "SEEDBench_IMG": {
+   "0": {
+    "split": "none",
+    "Overall": 0.7550590219224284,
+    "Instance Attributes": 0.7892019789201979,
+    "Instance Identity": 0.764609503003823,
+    "Instance Interaction": 0.7319587628865979,
+    "Instance Location": 0.7075664621676891,
+    "Instances Counting": 0.695136902329383,
+    "Scene Understanding": 0.7906903103229892,
+    "Spatial Relation": 0.5981735159817352,
+    "Text Understanding": 0.7261904761904762,
+    "Visual Reasoning": 0.7915407854984894
+   }
+  }
+ },
+ "eval_seconds": {
+  "SEEDBench_IMG": 12827.356323003769
+ },
+ "compress_seconds": 53.56045651435852,
+ "total_seconds": 12888.393801689148,
+ "peak_gpu_memory_gb": 15.626042366027832,
+ "compress_peak_gpu_memory_gb": 0.6545147895812988,
+ "details": {
+  "per_question": [
+   "SEEDBench_IMG"
+  ],
+  "predictions": [
+   "SEEDBench_IMG"
+  ],
+  "ranks": true
+ }
+}

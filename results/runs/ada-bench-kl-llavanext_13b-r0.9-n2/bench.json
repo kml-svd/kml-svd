@@ -1,0 +1,65 @@
+{
+ "family": "llavanext",
+ "low_rank": true,
+ "unwrapped": 280,
+ "new_tokens": 64,
+ "full": {
+  "weight_bytes": 26090330112,
+  "same_first_token": 16,
+  "same_8_tokens": 16,
+  "batch1": {
+   "batch": 1,
+   "prompts": 16,
+   "prompt_tokens": 1838.9375,
+   "prefill_ms": 570.5829271792027,
+   "decode_ms": 44.16938167369587,
+   "decode_median_ms": 44.24020551959984,
+   "kv_bytes_per_token": 819200.0,
+   "kv_mb": 1485.888671875,
+   "peak_gb": 26.67067861557007
+  },
+  "batch8": {
+   "batch": 8,
+   "prompts": 4,
+   "prompt_tokens": 1966.25,
+   "prefill_ms": 5151.290740483091,
+   "decode_ms": 100.88791489686137,
+   "decode_median_ms": 101.47825450985692,
+   "kv_bytes_per_token": 819200.0,
+   "kv_mb": 12682.8125,
+   "peak_gb": 41.68813371658325
+  }
+ },
+ "latent": {
+  "weight_bytes": 26090330112,
+  "same_first_token": 16,
+  "same_8_tokens": 15,
+  "batch1": {
+   "batch": 1,
+   "prompts": 16,
+   "prompt_tokens": 1838.9375,
+   "prefill_ms": 591.1436875612708,
+   "decode_ms": 45.77748181650855,
+   "decode_median_ms": 45.74319801758975,
+   "kv_bytes_per_token": 719200.0,
+   "kv_mb": 1304.5057773590088,
+   "peak_gb": 26.446635723114014
+  },
+  "batch8": {
+   "batch": 8,
+   "prompts": 4,
+   "prompt_tokens": 1966.25,
+   "prefill_ms": 5154.345749251661,
+   "decode_ms": 136.88758930162757,
+   "decode_median_ms": 138.28888296848163,
+   "kv_bytes_per_token": 719200.0,
+   "kv_mb": 11134.617614746094,
+   "peak_gb": 39.89566993713379
+  }
+ },
+ "parameters": {
+  "total": 13036542976,
+  "qkv": 2830771200
+ },
+ "gpu": "NVIDIA RTX 6000 Ada Generation"
+}
